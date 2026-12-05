@@ -1,0 +1,4 @@
+/* 検索ページ */
+#q { width: 100%; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+#hint { margin-top: 6px; }
+#hint a { color: var(--accent); }

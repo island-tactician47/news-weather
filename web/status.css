@@ -1,0 +1,6 @@
+/* 取得状況ページ */
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { border-bottom: 1px solid var(--line); padding: 6px; text-align: right; vertical-align: top; }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--sub); font-weight: normal; white-space: nowrap; }
+td .err { font-size: 11px; color: #d23c3c; word-break: break-all; }

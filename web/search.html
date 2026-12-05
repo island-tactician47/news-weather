@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ニュース天気 - 検索</title>
+<meta name="theme-color" content="#33415c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ニュース天気">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="search.css">
+</head>
+<body>
+<header>
+  <h1>📰 検索</h1>
+  <div class="meta" id="meta">データ未作成</div>
+</header>
+<nav>
+  <a href="home.html">天気</a>
+  <a href="genre.html">ジャンル別</a>
+  <a href="search.html" class="active">検索</a>
+  <a href="saved.html">保存</a>
+  <a href="status.html">取得状況</a>
+</nav>
+<main>
+  <div class="card"><input id="q" type="search" placeholder="言葉で探す（例：半導体、OpenAI、同性婚）" autocomplete="off"><div class="chips small" id="gfilter" style="margin-top:8px"></div><div class="note" id="hint"></div></div>
+  <div class="card" id="content"></div>
+</main>
+<script src="common.js"></script>
+<script>loadData("news.js"); loadData("weather.js");</script>
+<script src="search.js"></script>
+</body>
+</html>

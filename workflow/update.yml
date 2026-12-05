@@ -1,0 +1,60 @@
+# 3時間おき（日本時間 0・3・6・9・12・15・18・21時ごろ）にニュースを集め、GitHub Pagesに公開する。
+# Actions タブの「Run workflow」から手動でも実行できる。
+# ※ このファイルはリポジトリでは .github/workflows/update.yml に置く。
+name: ニュース更新
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"     # UTC 0,3,6…時 = 日本時間 9,12,15…時（3時間おき）
+  workflow_dispatch:
+  push:                       # コードを更新したら自動で再取得・公開（ボットの自動コミットでは起動しない）
+    branches: [main]
+    paths: ["**.py", "web/**.html", "web/**.js", "web/**.css", ".github/workflows/**"]
+
+permissions:
+  contents: write    # 貯めた見出しをリポジトリに保存するため
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      TZ: Asia/Tokyo
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 追加ライブラリは不要（Python標準だけで動く）
+      - name: ① ニュース取得
+        run: python fetch_news.py
+
+      - name: ② 天気を計算
+        run: python weather.py
+
+      - name: 結果をリポジトリに保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add data web/data
+          git diff --cached --quiet || git commit -m "ニュース更新 $(date +'%Y-%m-%d %H:%M')"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - id: deploy
+        uses: actions/deploy-pages@v4

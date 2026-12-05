@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ニュース天気</title>
+<meta name="theme-color" content="#33415c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ニュース天気">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<header>
+  <h1>📰 ニュース天気</h1>
+  <div class="meta" id="meta">データ未作成</div>
+</header>
+<nav>
+  <a href="home.html" class="active">天気</a>
+  <a href="genre.html">ジャンル別</a>
+  <a href="search.html">検索</a>
+  <a href="saved.html">保存</a>
+  <a href="status.html">取得状況</a>
+</nav>
+<main>
+  <div id="content"><div class="card empty">まだデータがありません。ランチャーで「まとめて ①→②」を実行してください。</div></div>
+  <div class="card note">
+    天気は、そのジャンルの直近24時間の見出しの多さを「ふだんの1日」と比べたものです（🔥の付いた見出しは重く数えます）。☀️静か → 🌤️ → ⛅いつも通り → 🌧️にぎやか → ⛈️荒れ模様 → 🌀大荒れ。取得を始めて3日たつまでは「🔭観測中」です。🔥は、急落・判決・事故など大きな動きを表す言葉が見出しに入っているしるしです。
+  </div>
+</main>
+<script src="common.js"></script>
+<script>loadData("news.js"); loadData("weather.js");</script>
+<script src="home.js"></script>
+</body>
+</html>

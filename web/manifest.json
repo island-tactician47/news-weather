@@ -1,0 +1,13 @@
+{
+  "name": "ニュース天気",
+  "short_name": "ニュース天気",
+  "start_url": "home.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f1ee",
+  "theme_color": "#33415c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
