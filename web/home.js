@@ -7,7 +7,8 @@
 
   box.innerHTML = NEWS.genres.map(g => {
     const w = W[g.id] || { icon: "❔", label: "未計算", n24: 0, avg: 0, daily: [], words: [] };
-    const items = NEWS.items.filter(it => it.g === g.id).slice(0, 4);
+    // 先頭のジャンル（目玉ニュース）は多めに出す
+    const items = NEWS.items.filter(it => it.g === g.id).slice(0, g.id === NEWS.genres[0].id ? 8 : 4);
     const max = Math.max(1, ...w.daily.map(d => d.n));
     const bars = w.daily.map((d, i) =>
       `<div class="${i === w.daily.length - 1 ? "today" : ""}" style="height:${(d.n / max) * 100}%" title="${d.d} ${d.n}件"></div>`).join("");

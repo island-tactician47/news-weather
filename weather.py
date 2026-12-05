@@ -23,7 +23,7 @@ STOP = set("""
 the and for with from that this into over after about amid says said will new more than its are was were has have
 not but you your how why what who when where which their they them his her our out off can could would should may
 inc ltd co corp news report reports update live week year years day today first just also one two three per via
-株価 日経平均 為替 日銀 金利 化学 化学品 化学メーカー 素材 研究 新素材 触媒 化合物 生成 人工知能 ゲイ 同性婚 性的少数者
+株価 日経平均 為替 日銀 金利 化学 化学品 化学メーカー 素材 研究 新素材 触媒 化合物 生成 人工知能 首相 政府
 発表 開始 提供 公開 予定 可能 対応 発売 実施 記者 会見 年度 今年 来年 昨年 日本 世界 東京 速報 ニュース 解説
 """.split())
 EN_WORD = re.compile(r"[A-Za-z][A-Za-z0-9\-]{2,}")

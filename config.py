@@ -16,6 +16,17 @@ def gnews(query, lang="ja"):
 
 GENRES = [
     {
+        "id": "top", "name": "目玉ニュース", "emoji": "📌", "color": "#c0392b",
+        "feeds": [
+            {"name": "NHK 主要ニュース", "lang": "ja", "url": "https://www3.nhk.or.jp/rss/news/cat0.xml"},
+            {"name": "Yahoo!ニュース 主要", "lang": "ja", "url": "https://news.yahoo.co.jp/rss/topics/top-picks.xml"},
+            {"name": "Googleニュース トップ", "lang": "ja", "url": "https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja"},
+            {"name": "Google News Top (US)", "lang": "en", "url": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en"},
+        ],
+        "hot": ["速報", "地震", "津波", "噴火", "台風", "大雨", "死亡", "辞任", "解散", "緊急", "テロ", "攻撃",
+                "breaking", "earthquake", "killed", "resigns", "attack"],
+    },
+    {
         "id": "fin", "name": "金融", "emoji": "💹", "color": "#1f6fb2",
         "feeds": [
             {"name": "Googleニュース（株・為替）", "lang": "ja",
@@ -53,16 +64,6 @@ GENRES = [
         ],
         "hot": ["新モデル", "発表", "公開", "規制", "訴訟", "買収", "障害", "流出",
                 "launch", "release", "lawsuit", "regulation", "acquire", "outage"],
-    },
-    {
-        "id": "gay", "name": "ゲイ・LGBTQ", "emoji": "🏳️‍🌈", "color": "#d2563c",
-        "feeds": [
-            {"name": "Googleニュース（LGBTQ）", "lang": "ja", "url": gnews("LGBTQ OR 同性婚 OR ゲイ OR 性的少数者")},
-            {"name": "PinkNews", "lang": "en", "url": "https://www.thepinknews.com/feed/"},
-            {"name": "The Advocate", "lang": "en", "url": "https://www.advocate.com/rss.xml"},
-        ],
-        "hot": ["判決", "違憲", "合憲", "法案", "可決", "成立", "差別", "禁止",
-                "ruling", "court", "bill", "ban", "law", "supreme"],
     },
 ]
 
