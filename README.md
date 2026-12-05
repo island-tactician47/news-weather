@@ -28,7 +28,7 @@ NEW は、前回アプリを開いた後に入った見出しに付く。🔥は
 | weather.py | ② 天気と話題の言葉 → web/data/weather.js |
 | launcher.py / launch.bat | PCで手動実行・ページを開くランチャー |
 | web/ | 表示ページ（ページごとに html・js を分けている。共通部品は common.js・common.css） |
-| workflow/update.yml | GitHub Actions の設定（リポジトリでは .github/workflows/update.yml に置く） |
+| .github/workflows/update.yml | GitHub Actions の設定 |
 | docs/仕様書.md | 天気の決め方など |
 
 ## PCで試す
