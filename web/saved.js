@@ -1,5 +1,6 @@
 // 保存ページ：☆を押した見出し（このブラウザのlocalStorageに保存。7日たっても消えない）
 (() => {
+  applyExtra();
   if (window.NEWS) document.getElementById("meta").textContent = updatedText();
   const box = document.getElementById("content");
 

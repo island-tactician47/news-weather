@@ -1,9 +1,11 @@
 // ジャンル別ページ：ジャンルのタブ ＋ 絞り込み（すべて／日本語／英語／🔥だけ）＋ 日付ごとの一覧
 (() => {
+  applyExtra();
   if (!window.NEWS) return;
   document.getElementById("meta").textContent = updatedText();
   const params = new URLSearchParams(location.search);
   let genre = params.get("g") || store.get("lastGenre", NEWS.genres[0].id);
+  if (!NEWS.genres.some(g => g.id === genre)) genre = NEWS.genres[0].id;  // 隠しモードを切ったときなど
   let filter = store.get("genreFilter", "all");
   const FILTERS = [["all", "すべて"], ["ja", "日本語"], ["en", "英語"], ["hot", "🔥だけ"], ["new", "NEWだけ"]];
 

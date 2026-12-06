@@ -1,5 +1,6 @@
 // 取得状況ページ：取得元ごとの成否（Googleニュースなどが急に読めなくなったときの確認用）
 (() => {
+  applyExtra();
   const S = window.FEED_STATUS;
   if (!S) { document.getElementById("content").innerHTML = `<div class="empty">まだ取得していません</div>`; return; }
   document.getElementById("meta").textContent = updatedText();

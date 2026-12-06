@@ -1,5 +1,6 @@
 // 検索ページ：全ジャンルの見出し（直近7日）から言葉で探す。スペース区切りは「すべて含む」
 (() => {
+  applyExtra();
   if (!window.NEWS) return;
   document.getElementById("meta").textContent = updatedText();
   const q = document.getElementById("q");

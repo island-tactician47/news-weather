@@ -1,5 +1,6 @@
 // 天気ページ：ジャンルごとの天気・7日間の見出し数・話題の言葉・最新の見出し
 (() => {
+  applyExtra();
   if (!window.NEWS) return;
   document.getElementById("meta").textContent = updatedText();
   const W = (window.WEATHER && WEATHER.genres) || {};

@@ -4,7 +4,7 @@
 ふだん ＝ 取得を始めてから直近24時間より前までの、1日あたりの平均（最大 KEEP_DAYS 日）。
 貯まった日数が MIN_DAYS_FOR_WEATHER 未満の間は「観測中」と表示する。
 
-出力: web/data/weather.js
+出力: web/data/weather.js（隠しジャンルは web/data/xw.js）
 """
 import json
 import re
@@ -57,13 +57,15 @@ def main():
     meta = json.loads((BASE / "data" / "meta.json").read_text(encoding="utf-8"))
     now = int(time.time())
     day_ago = now - 86400
-    start = max(now - KEEP_DAYS * 86400, meta.get("first_fetch", now))
-    base_days = max(0.0, (day_ago - start) / 86400)
+    first_all = meta.get("first_fetch", now)
 
     today = datetime.fromtimestamp(now, JST).date()
     out = {}
     for g in GENRES:
         gi = [it for it in items if it["g"] == g["id"]]
+        # 「ふだん」の期間：そのジャンルの取得開始（最大 KEEP_DAYS 日前）から24時間前まで
+        start = max(now - KEEP_DAYS * 86400, meta.get("genre_first", {}).get(g["id"], first_all))
+        base_days = max(0.0, (day_ago - start) / 86400)
         recent = [it for it in gi if it["ts"] >= day_ago]
         base = [it for it in gi if start <= it["ts"] < day_ago]
         n24, hot24 = len(recent), sum(it["hot"] for it in recent)
@@ -95,8 +97,11 @@ def main():
         }
         print(f"  {g['name']:<8} {icon} {label}（24時間 {n24}件・🔥{hot24}、ふだん {avg_n:.1f}件/日、指数 {score:.2f}）")
 
-    (BASE / "web" / "data" / "weather.js").write_text(
-        "window.WEATHER = " + json.dumps({"updated": now, "genres": out}, ensure_ascii=False) + ";\n", encoding="utf-8")
+    hidden = {g["id"] for g in GENRES if g.get("hidden")}
+    for name, var, keep in (("weather.js", "WEATHER", False), ("xw.js", "WEATHER_X", True)):
+        part = {k: v for k, v in out.items() if (k in hidden) == keep}
+        (BASE / "web" / "data" / name).write_text(
+            f"window.{var} = " + json.dumps({"updated": now, "genres": part}, ensure_ascii=False) + ";\n", encoding="utf-8")
     print("weather.js を書き出しました")
 
 

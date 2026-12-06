@@ -5,6 +5,7 @@
   data/meta.json         … 初回取得日など
   web/data/news.js       … ページ用の見出しデータ
   web/data/status.js     … 取得元ごとの成否（状況ページ用）
+  web/data/x.js          … 隠しジャンル（hidden: True）の見出しと成否
 
 本文は保存しない（見出し・出典・時刻・リンクだけ）。記事は元サイトで読む。
 追加ライブラリ不要（Python標準のみ）。
@@ -116,6 +117,11 @@ def main():
     items = load_json(DATA / "items.json", [])
     meta = load_json(DATA / "meta.json", {})
     meta.setdefault("first_fetch", now)
+    # ジャンルごとの取得開始時刻（あとから足したジャンルの天気が、取得前の期間で薄まらないように）
+    # すでに見出しがあるジャンルは全体の取得開始時刻、新しく足したジャンルは今
+    have = {it["g"] for it in items}
+    for g in GENRES:
+        meta.setdefault("genre_first", {}).setdefault(g["id"], meta["first_fetch"] if g["id"] in have else now)
     old_status = {s["url"]: s for s in load_json(DATA / "feed_status.json", [])}
 
     seen_ids = {it["id"] for it in items}
@@ -163,14 +169,24 @@ def main():
     (DATA / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "feed_status.json").write_text(json.dumps(status, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    genres = [{k: g[k] for k in ("id", "name", "emoji", "color")} for g in GENRES]
+    hidden = {g["id"] for g in GENRES if g.get("hidden")}
     web, per = [], {}
     for it in kept:  # kept は新しい順
         per[it["g"]] = per.get(it["g"], 0) + 1
         if per[it["g"]] <= WEB_PER_GENRE:
             web.append({k: it[k] for k in ("id", "g", "t", "src", "url", "ts", "seen", "lang", "hot")})
-    write_js(WEB_DATA / "news.js", "NEWS", {"updated": now, "genres": genres, "items": web})
-    write_js(WEB_DATA / "status.js", "FEED_STATUS", {"updated": now, "feeds": status})
+
+    def genre_list(want_hidden):
+        return [{k: g[k] for k in ("id", "name", "emoji", "color")} for g in GENRES if bool(g.get("hidden")) == want_hidden]
+
+    write_js(WEB_DATA / "news.js", "NEWS", {"updated": now, "genres": genre_list(False),
+             "items": [it for it in web if it["g"] not in hidden]})
+    write_js(WEB_DATA / "status.js", "FEED_STATUS", {"updated": now,
+             "feeds": [st for st in status if st["genre"] not in hidden]})
+    # 隠しジャンル（タイトルを5回タップしたときだけページが読み込む）
+    write_js(WEB_DATA / "x.js", "NEWS_X", {"genres": genre_list(True),
+             "items": [it for it in web if it["g"] in hidden],
+             "feeds": [st for st in status if st["genre"] in hidden]})
 
     ok = sum(s["ok"] for s in status)
     print(f"\n取得元 {ok}/{len(status)} 成功、新着 {added_total}件、保存 {len(kept)}件")

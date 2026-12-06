@@ -65,6 +65,17 @@ GENRES = [
         "hot": ["新モデル", "発表", "公開", "規制", "訴訟", "買収", "障害", "流出",
                 "launch", "release", "lawsuit", "regulation", "acquire", "outage"],
     },
+    # hidden: True のジャンルは、ふだんの画面に出さない（タイトルを5回タップで表示／非表示）
+    {
+        "id": "gay", "name": "ゲイ・LGBTQ", "emoji": "🏳️‍🌈", "color": "#d2563c", "hidden": True,
+        "feeds": [
+            {"name": "Googleニュース（LGBTQ）", "lang": "ja", "url": gnews("LGBTQ OR 同性婚 OR ゲイ OR 性的少数者")},
+            {"name": "PinkNews", "lang": "en", "url": "https://www.thepinknews.com/feed/"},
+            {"name": "The Advocate", "lang": "en", "url": "https://www.advocate.com/rss.xml"},
+        ],
+        "hot": ["判決", "違憲", "合憲", "法案", "可決", "成立", "差別", "禁止",
+                "ruling", "court", "bill", "ban", "law", "supreme"],
+    },
 ]
 
 KEEP_DAYS = 7            # 何日分の見出しを保存しておくか

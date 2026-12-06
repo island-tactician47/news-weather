@@ -13,8 +13,12 @@
 })();
 
 // データファイルを毎回最新で読む（古いキャッシュを表示しないように）
+// 隠しモード中は、隠しジャンルのデータ（x.js・xw.js）も一緒に読む
 function loadData(name) {
-  document.write(`<script src="data/${name}?v=${Date.now()}"><\/script>`);
+  const v = Date.now();
+  document.write(`<script src="data/${name}?v=${v}"><\/script>`);
+  if (SECRET && name === "news.js") document.write(`<script src="data/x.js?v=${v}"><\/script>`);
+  if (SECRET && name === "weather.js") document.write(`<script src="data/xw.js?v=${v}"><\/script>`);
 }
 
 // localStorage は使えない環境もあるので必ず try で包む
@@ -22,6 +26,33 @@ const store = {
   get(key, def) { try { const v = localStorage.getItem(key); return v === null ? def : JSON.parse(v); } catch (e) { return def; } },
   set(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* 保存できなくても動作は続ける */ } },
 };
+
+// 隠しモード：ヘッダーのタイトルを3秒以内に5回タップで切り替え
+const SECRET = store.get("x", false);
+(() => {
+  const h1 = document.querySelector("header h1");
+  if (!h1) return;
+  let taps = [];
+  h1.addEventListener("click", () => {
+    const t = Date.now();
+    taps = taps.filter(x => t - x < 3000).concat(t);
+    if (taps.length >= 5) {
+      store.set("x", !SECRET);
+      h1.textContent = SECRET ? "🔒" : "🔓";
+      setTimeout(() => location.reload(), 400);
+    }
+  });
+})();
+
+// 隠しジャンルのデータを通常のデータに混ぜる（各ページのスクリプトの最初に呼ぶ）
+function applyExtra() {
+  if (!SECRET || !window.NEWS || !window.NEWS_X || NEWS._x) return;
+  NEWS._x = true;
+  NEWS.genres = NEWS.genres.concat(NEWS_X.genres);
+  NEWS.items = NEWS.items.concat(NEWS_X.items).sort((a, b) => b.ts - a.ts);
+  if (window.FEED_STATUS) FEED_STATUS.feeds = FEED_STATUS.feeds.concat(NEWS_X.feeds);
+  if (window.WEATHER && window.WEATHER_X) Object.assign(WEATHER.genres, WEATHER_X.genres);
+}
 
 // 前回開いた時刻（この起動中は固定。それ以降に入った見出しに NEW を付ける）
 const PREV_VISIT = (() => {
