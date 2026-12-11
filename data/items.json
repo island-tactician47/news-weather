@@ -1,5 +1,676 @@
 [
 {
+"id": "c936e14f6867",
+"g": "top",
+"t": "地震情報",
+"src": "Yahoo!ニュース 主要",
+"url": "https://news.yahoo.co.jp/pickup/6601762?source=rss",
+"ts": 1796994120,
+"seen": 1796994290,
+"lang": "ja",
+"hot": true
+},
+{
+"id": "7c0353a4f88b",
+"g": "fin",
+"t": "Wall Street fears the Fed is hiking rates too aggressively: U.S. stocks plummet across the board, while gold and silver…",
+"src": "深潮TechFlow",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTBiekVBQUwwLUtSMllxNml3dUxVa05ackx4TUFYN2N3VWpEazFnWHB4ZW1JQThsNEhDbDNLZGluV29jcU5wN2w0bEhoa0s0WEZ6TnhHYzBQWF9QeHFYVGZyaUVvSmNHc1JNNXBrUWMxeVJKWW1ud1lUdVQ0bzhLRENiWS1DT3FaU0s4OUhkYkdoZ1AxSWVDcDhZSG13aXMxTEdLdUduLW1iT0xON2tiVzVxdUc?oc=5",
+"ts": 1796993998,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "5eeffdce831b",
+"g": "ai",
+"t": "AI beats humans at creative writing but has one surprising weakness",
+"src": "Science Daily",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MTnN0OWlTTTV3bHJCdFh3UlFVWXdmYjNpaHlLTFBCOUdMbG41VGZMdTg2amRBME05cU41NU44dGJlandodWNGUVQ3cWZjNHFhbVVxQkVsTE5CSHRoMXNYdG5yNUpFYjlvMnN3OXRn?oc=5",
+"ts": 1796993771,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "5a7356a1d1a8",
+"g": "gay",
+"t": "Princess Diana’s ‘revenge dress’ buyer revealed after record $7.2m Sotheby’s sale",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/diana-revenge-dress-buyer-2026/",
+"ts": 1796993766,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "11b3f0b3693f",
+"g": "gay",
+"t": "The Game Awards 2026 winners: full list as GTA 6 sweeps",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/gta-vi-game-awards-2026/",
+"ts": 1796993667,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "b17b011c7868",
+"g": "gay",
+"t": "Who is Dario Amodei, Time’s Person of the Year 2026?",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/dario-amodei-time-2026/",
+"ts": 1796993580,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "d48d97f50546",
+"g": "gay",
+"t": "Tesco data breach: what Whoosh customers need to know and what to do",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/tesco-whoosh-breach-2026/",
+"ts": 1796993513,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "81e9e0bf8862",
+"g": "top",
+"t": "Stocks tumble as investors fret over stubborn inflation and rising interest rates",
+"src": "CBS News",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkdySjZGMTc5eG0wdWRodEZKa3h3ek4xMFlldzlvWDFNYm5ILWUxZHdTT1ptSGJTVnFhQ2REeWR5Sl85VnJOYTZiVGFNSkloTHZYZWMtYnZ2S3BZblZrWHJiSHo5eUxLRWdsUDBfZWRRNVFodzJxZDBaYXNReGt5OXN2TTA?oc=5",
+"ts": 1796993474,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "66be9616e163",
+"g": "gay",
+"t": "Sheriff refuses to apologise for and delete posts calling trans people ‘mentally ill’",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/keith-swank-trans-posts/",
+"ts": 1796993409,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "df099031e54a",
+"g": "gay",
+"t": "George RR Martin’s wife Parris McBride dies aged 75",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/parris-mcbride-death-2026/",
+"ts": 1796993317,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "e513e2d641ee",
+"g": "gay",
+"t": "Kelsey Grammer slammed for telling struggling Americans to ‘get a second job’",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/kelsey-grammer-fox-news-2026/",
+"ts": 1796993272,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "4ed64036667b",
+"g": "gay",
+"t": "Why does Tyson Fury boycott the BBC and Sports Personality of the Year?",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/tyson-fury-bbc-boycott-2026/",
+"ts": 1796992938,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "3c967ec1639a",
+"g": "ai",
+"t": "NTTデータ、信用金庫向け共同利用型生成AIサービスを提供開始 - 42信用金庫が利用",
+"src": "マイナビニュース",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RRzJSNG9QdGNnOUFJQkNDYWFoMXVfSUlyOXFsMGJyRi15RUx2aWpVRmFZdFk4MEI4d1pTR1NrdGlHYThsb3FfUS1GcEFOTDRhcWtpc0VDczhMM2NON3NMVk8wQW1OUi1L?oc=5",
+"ts": 1796992800,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "32b3b555a357",
+"g": "fin",
+"t": "Treasury yields sink to two-week low as AI stock selloff drags into Friday",
+"src": "CEO Economy",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0FxcnZ3QnJidHRZcnh1RHI2Q1hObVI2dUVxRV9mNHBqbDkxOUM2Skw5dWItQ0lOSHI1dTI3X01kMlg3eHJ3d2RIQldFUFJjLU8tLUpXWXBXQVNlQnh5dHFaanVZWTc0c2tYWG1zVl9kV3pqV3MyZkk4VGZGUjBOWGlFZVRjZWR4LVhRMVI4NDBMUlMzNHNNblRoeUlSaThOZ3Q0?oc=5",
+"ts": 1796992772,
+"seen": 1796994290,
+"lang": "en",
+"hot": true
+},
+{
+"id": "8d54c2dda40e",
+"g": "gay",
+"t": "Prue Leith hits back at Sandi Toksvig’s Bake Off claims, calling her ‘difficult’",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/sandi-toksvig-bake-off-2026/",
+"ts": 1796992577,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "772ea88e90e4",
+"g": "gay",
+"t": "Jesse Eisenberg says gay men ‘saved’ his life through community theatre",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/jesse-eisenberg-gay-men-theatre/",
+"ts": 1796992468,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "f0aa8cd69c3c",
+"g": "gay",
+"t": "Royal Mail last posting dates for Christmas 2026 and what never to write on parcels",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/royal-mail-christmas-post-warning/",
+"ts": 1796992422,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "406d35876fa5",
+"g": "ai",
+"t": "Florida Supreme Court cites artificial intelligence in need for new judges",
+"src": "Sun Sentinel",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTDZ2bXFSZks4MnRaZUxnSzhCb3B6QS1pRXVONnRmUWJ5aGR4OHNiaW1wR0dNZGlhZTItZ0ZWbmd4MTNrRFhOWFdfVndoWTZPZXBIVXBkcUgzcTlzQzh2R1JJMDlGWnFmQjh2emV4SXVSSFZJa3NGV3JabTB1enpYVFQtZWNpcVJNQnVia3ZueDlDSklDV1ZDTEJJd2pRUDFqNDE1UkY3bFhfc3dkTF9tc3pIazI5QQ?oc=5",
+"ts": 1796992350,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "3e33ac77f3e3",
+"g": "gay",
+"t": "Luigi Mangione murder trial: judge rejects double jeopardy bid and sets date",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/luigi-mangione-trial-2027/",
+"ts": 1796992327,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "5f57f5293e88",
+"g": "gay",
+"t": "Dracula and Frankenstein enter the public domain in 2027: what it means",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/dracula-frankenstein-public-domain-2027/",
+"ts": 1796992242,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "cd5d7ddea5b0",
+"g": "top",
+"t": "陸尉死亡「訓練の認識」と指導役",
+"src": "Yahoo!ニュース 主要",
+"url": "https://news.yahoo.co.jp/pickup/6605890?source=rss",
+"ts": 1796992218,
+"seen": 1796994290,
+"lang": "ja",
+"hot": true
+},
+{
+"id": "d5dca1920fcb",
+"g": "gay",
+"t": "Eamonn Holmes dies aged 67: Ruth Langsford leads tributes to TV presenter",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/eamonn-holmes-death-2026/",
+"ts": 1796992168,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "7c5398b1b594",
+"g": "gay",
+"t": "Dwyane Wade’s son Zaire Wade charged with attempted murder and animal cruelty",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/zaire-wade-indictment-2026/",
+"ts": 1796991981,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "4317df69c1aa",
+"g": "gay",
+"t": "Who is Gadi Eisenkot? Israel’s new prime minister who ousted Netanyahu",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/netanyahu-ousted-israel-2026/",
+"ts": 1796991876,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "e4e8d3ebc695",
+"g": "gay",
+"t": "Who is Paris Dylan? Don McLean’s girlfriend of 10 years shares heartbreaking tribute",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/don-mclean-death-2026/",
+"ts": 1796991778,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "2aaf76336207",
+"g": "top",
+"t": "パンチくん死ぬ 9日から食欲不振",
+"src": "Yahoo!ニュース 主要",
+"url": "https://news.yahoo.co.jp/pickup/6605889?source=rss",
+"ts": 1796991664,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "f44fa801bd87",
+"g": "top",
+"t": "Voyager 1 is sending data again, but problems remain",
+"src": "CNN",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTM1VFhHdlB4RmQzS0R1MHQwMU9UeXctRW9VSHRNc2xnX2xEMUgwY0hscXR6aHZtOGtiU0o3UnlsaUxlYVR1RXlfakpEUHhETGQxT1QwZFJTVGJuR2d4TXQwWlg2Wm5iSUxUXy11dWNjaEUwc0poOE1EMVFidWhSMEt0Y0tGRlU?oc=5",
+"ts": 1796991527,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "117cc1d1e13e",
+"g": "top",
+"t": "不明の小型機の破片と確認 海保",
+"src": "Yahoo!ニュース 主要",
+"url": "https://news.yahoo.co.jp/pickup/6605888?source=rss",
+"ts": 1796990656,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "62c3b6e3d8dc",
+"g": "fin",
+"t": "Trump Rages “The Fed Is Killing the Market!!!” After the Dow’s 1,587-Point Plunge",
+"src": "24/7 Wall St.",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNelBvLTdyMWp1T2JIY1M3RVltTnBkUEc5YXMzTFpXWkhkYndRdmwyWDI5TFRYRFFHSE5felhPVGVjTjV0ZkFINzVVVnBWaG9sVVBfclUyZ2hmX2J2UUIzOFpyaHFxUUQzTTZ1dEFlaXItb2dCc2kxVUhhanhEcXlrbnJBRDVFNWpyTWhQMTlid2hiWmZZb21xTXVxakM4X1Uyek9uTWU1NHdKRjE5UzJrejBRLXh2eE8xdmc?oc=5",
+"ts": 1796990520,
+"seen": 1796994290,
+"lang": "en",
+"hot": true
+},
+{
+"id": "ce90c9d3ed70",
+"g": "top",
+"t": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
+"src": "The New York Times",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkk4aUo3UEtTbExMN2lxNHd0U1czeHAzcFQwZ2wzR0hkV0RZX1ZFRmQyQ3g4WW0zcGVUUmVQQjVoTnlJUmUwYmVpaXB6VFRkdVlSSEJhaDhQNkstUXZ1RVdOdGE4NnhDQ3ZKYU1KZF9mS0xRRHhETVNOa3NwMlJHcjMwUmQ?oc=5",
+"ts": 1796990047,
+"seen": 1796994290,
+"lang": "en",
+"hot": true
+},
+{
+"id": "e951533498c1",
+"g": "ai",
+"t": "Artificial Intelligence and Explainability in Radiology: A Comprehensive Review of Trustworthy Diagnostic Imaging Systems",
+"src": "Cureus",
+"url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLVZWc2d3b3VhY3Y0X2xqX09aRnAySW1iUmd6Tldzbnoya0k1UUVzMWQzcEZTNVlCSnFVbUgxTm1BdFZFQUxFVDZHRURoLXVjQWFqcWVvX0V5SUhPV3Y0YWZEU1FhNjhvYUpoNFNGUjd1b1RrdmMwZ1FJa3UwbjFTc2cyWHhYQjFuWlJfYXpORldZYzNTVTgxZUxsd3V0X01GMGVPbHJpUmZGRjFUVmlybVFJZnQxaHNOTHIxeFJiUFRfcUg0cklTdWdWbWhOWHRZMzRJdEJfc1lGQjVEYWR0Tk9NeHVuclBnVDRydHNpcU4?oc=5",
+"ts": 1796989661,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "2e2124cf01bf",
+"g": "top",
+"t": "【フィギュア】島田麻央、SPの歴史的高得点に「ビックリ」早朝から攻めの調整、盤石の仕上がり（日刊スポーツ）",
+"src": "Yahoo!ニュース",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qd1VJS09WMW5PQnlmVmd6blpiVVlLMkFTQUVRS2JsVi1QV1BQa01vUGh2NFBRNlJpcGxNVGdMVWJXU3doMnBod3hqY1NyS2kwMHhqb3BfcWpkQzNralIxQU1lWmpGeVZTc3BKeFdsQ0tVY09TM3p5MjB2UklOa2M?oc=5",
+"ts": 1796989645,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "82a49055efbf",
+"g": "chem",
+"t": "蛇口の水は、誰が測っているのか――米ダウの化学物質放出が問う「監視の空白」｜Soichi Noguchi",
+"src": "Howl.Link",
+"url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YZmlKdzRTX2RiWVlhVnJHQlFTS0xoS3g2MVU3Rm9YMHE2aUl2MkpqMWZUN2RnSGc1T084?oc=5",
+"ts": 1796989628,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "22e5f9a1c2c9",
+"g": "gay",
+"t": "Lady Gaga revealed to be playing bloodthirsty ruler in The Witcher 4",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/witcher-4-lady-gaga-2028/",
+"ts": 1796989519,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "8cd0c0dc4d0f",
+"g": "ai",
+"t": "See nighttime construction photos of Port Washington's AI data center",
+"src": "Milwaukee Journal Sentinel",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa25qc1hXVXRCS3A3Wm9FcXBKRnFsU0E1dERwSUhHTmJTaVRaTi0xZll6M2VZRjRMdGRySjhrdWJJY1l4NE11eXZubDB6c3ZyQVphaGpaaGlUX0hlYW1MUTRGS3NkSHZDSUNfSkZqbUNYSEZaSERQVE04YzdrcWxhcTI0MkhlVmtQVVZsWE5BY1U5NXc0QW9Cb3ZGMFhwSkNVQU9pRVBSMWJBZ1BqUlpVYXBudjIzZXF5Y3RlTkNFSGdLbXdYeXJxVUFB?oc=5",
+"ts": 1796989500,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "3603b2b4ec1a",
+"g": "gay",
+"t": "How to buy Jennifer Lopez O2 tickets for her only UK show of 2027",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/jennifer-lopez-o2-tickets-2027/",
+"ts": 1796989215,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "15ab4fceb8bb",
+"g": "top",
+"t": "白鳥久美子 子の発達巡り語った訳",
+"src": "Yahoo!ニュース 主要",
+"url": "https://news.yahoo.co.jp/pickup/6605887?source=rss",
+"ts": 1796989162,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "ef9fac94fdc0",
+"g": "chem",
+"t": "ドンナイ省、化学物質に浸された疑いのある水牛と牛の肉と内臓約4トンを一時的に押収",
+"src": "Laodong.vn",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHpuQl9sZEZVa0xHVDFHT0NPYlpNbkxPNFVJSXZaeXdZa040VTM0TmFha3hjQURqa0Q0NkNQQVMzQ2tDNzZ4WDNEWlZEcXNlNXRONWhmcmRiVGFEV0trOUpvNVctVm9BaFBVUXNVTjJvUXhXX2FfdnN6emJUdXhvWlJ3THI3OFFoYm9MZ3ZfOGVCM1JkeEhPUlBZN0lJelo4ZWticmFzRTFtWkpLTXlSRlM5bS1ta3plNTVJ?oc=5",
+"ts": 1796988944,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "ebb11c3b49a5",
+"g": "top",
+"t": "Politician who replaced murdered daughter on ballot is shot dead in coffee shop in Mexico",
+"src": "CBS News",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSks5akx4R3ZNXzBUNFFSdThscE5KeHl3WEhBVng3ZEJxZWhwb25SR1VFelF6dVR2bmhoLThaY0FkeFdkeXVVV0V1VkJUMGhocXJ1MjJBZ1pWQ00tWE9hQlpOd1AweEwwYWxBS3AwQmM4U0ZOWWs0RTVycU4wSFpsb3l5dU82Q1ZjS0FONlBjYzlxdUYzcnJOVnR6aVJDUFE?oc=5",
+"ts": 1796988840,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "692dde362be6",
+"g": "top",
+"t": "フィギュアテキスト速報 グランプリファイナル2026・ペアSP",
+"src": "毎日新聞",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Xa1c2WmJQSlVhZG5rcTZ4MkN3akNDVnZ0Q3NtaExhSFNyaVNWOV9uUzBMU0JtVU9sNlhUT3dLZEtJdDdGa0hCOElodWREN0NpRUZva18yWkgwREhqWk1SY3h5TDlsemFu?oc=5",
+"ts": 1796988808,
+"seen": 1796994290,
+"lang": "ja",
+"hot": true
+},
+{
+"id": "26813b7e5752",
+"g": "top",
+"t": "TGA2026で新作が発表された『逆転裁判』シリーズ、『デッドライジング』リマスター版がお買い得に。カプコンWinterセールが開催",
+"src": "ファミ通",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lai1nZHlFWnNfVjNoemVIakQ0T1RZODZ6ckhfMDhFUmVIcUhLMXppbzNzV2VZQXBUeDduRzZOWTU1UGRXYzgwS2Eyb3UtVmMwQU51dmhvWQ?oc=5",
+"ts": 1796988600,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "59e3b9172a34",
+"g": "chem",
+"t": "ドンナイ省：水牛と牛の内臓を石灰水に浸けている施設が発見された。",
+"src": "Vietnam.vn",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDJlX2MwYWROTHZzV2VaTDhJQmwyNFRLdzIxVUozOTFOX1poU0FYSm5hc3FJZ2FNUnNPem5HMVhxQ1pEQkwxUUZMVWlOaG5FZjluYWRqdTdJWlZsVS1Qb1NkaEhXQWg2QmcxUW1rdl80Zk1seHVoLTRxRlBhZVJveXJkT2xhckc4M0JoNjVkb3Q?oc=5",
+"ts": 1796988341,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "2872b9c3c813",
+"g": "ai",
+"t": "AI in 2026: How open-weight challenged dominance of proprietary models",
+"src": "Business Standard",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVDN1NXZEd0E5dnVVT0JOSzZPX25HUFNfNGR3VUpIUWdGRkg0cG5BNUZYZk1FNDVqTkxCUUMweVVKTlczeWxKdmJOUWNhcVBHMl9sUVZ1SFpLTWs4bENzdGhyQmpuMzZ4VDZWSWlDOHlXcmYtcGI5dmQzSGpiUDJSVERfN213YS1LaUVXeENsOHBQQjdfSnFZS01jZmd2NXd6NWtOeHdJTVY4R1FMaGlqWFhVcUVrd1VyNDhnN0ZUQTVtZFdyZ2dPUG9lSDV4YXc1cUdSajB0UVNFVTFCNWpSYlZfNlNoN21vT0xWRTljSdIB9AFBVV95cUxPekV0MjB2RXFlaU45Nk9jSFA5bEgzSGVpbG91dlRubTF1WVRQYkNZTFo0UnNLcElubkhXVzdUZXZYaFpmekpIWHlwa3JPUHljRGpvTUs1NTNwN2I5YTgtT0dYMmN4MGlJSlFWN3Q2ekE4YjZHQ1l1TFNGeEI2Wml5Slk1OUVpQ1RNdjBFZ1NZZGhGQjVuOXgxb0xHLU9GYmhaQkdpaXFsTmJXd3I1ODh0UlU0NXcxeExPZy1BclBDQndGMnFmWE9HcFlsZWVYVGhFcVd2a2ZYNVVWNl9Pb280NHFUR2lraWoxRWF3T25UVXF4MTNH?oc=5",
+"ts": 1796988270,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "d80f49b49fc0",
+"g": "gay",
+"t": "Justin Timberlake says Janet Jackson’s Super Bowl ‘wardrobe malfunction’ was planned",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/timberlake-super-bowl-2004/",
+"ts": 1796988215,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "19c64a2e5064",
+"g": "top",
+"t": "人気ニホンザル・パンチくん 天国へ 死因は「現在解明中」 まだ1歳…9日から食欲不振（スポニチアネックス）",
+"src": "Yahoo!ニュース",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yT1licjFjazhIMHdHUmhsU0pxNy1zQU4wSFBvaVY4MWhub2k2Rm9JQmFyS0ZMY2IxMk5NYmgzcUFzYmdGWVc1Mjl2NlJtLVByRml1RHA1TzFGVldNVmo3V3N1amxHbHA4OVM3WHBYQ21xV240SFF4Z3ZTMzFLa28?oc=5",
+"ts": 1796987842,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "4411d7588e71",
+"g": "fin",
+"t": "来週（12/14～18）の日経平均株価の予想レンジは、5万5500～5万9500円！ 12/18の日銀金融政策決定会合後の会見、米オラクルなどAI関連株の決算に注目",
+"src": "ダイヤモンド・オンライン",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOWi1GY2hFSU5VbTZydnlKVmtzSG5ZYnpQX05OeVoydG5SWUY1QkZvLUxsd1ltZ2NieVFjZ1BOYjBZQ3l0OF9fN0FiYVVSbkFrZlVZ?oc=5",
+"ts": 1796987700,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "ce36f669123c",
+"g": "chem",
+"t": "当局はドンナイ省の食品加工施設を捜索し、化学薬品に浸された4トンの肉と内臓を発見した。",
+"src": "Vietnam.vn",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVzZwTEo1cEFfMl9Ccm80a1VSRnJEakNCX2hmYTRsbWxYRUJ1N09lVHNnUUdkVEY3S1JCWTczeG5pNS1QOURZR0pYR1phV1BIb09aY3JzaW95ZzVFUHNBdzNjU2hBdGFlcUVSQzBzSmZ5N0dHRHhhV0tNMzV0VGYwVmRtQnNXdFpTRGdGLWg4eUhhZzVFUnlpMFlJYndWNzhfS1N2RnFaLWh5RF8zQTJnaEpGRFFXWFE?oc=5",
+"ts": 1796987637,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "61aae5b15587",
+"g": "top",
+"t": "岡田芽依2位、金沢純禾は3位 バースが新女王―ジュニアGPファイナル（時事通信）",
+"src": "Yahoo!ニュース",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JcjFHZ29iQzhKR1J0UHdQaFFOMFpBOVdia1J5RUkydU9aQTd4Q0NkZF9oZUJYU1FvM1VDTmpWQUNRRm85OFZYcjQtOFk0ZEh6cElyWXVDMEw4Zm5seWZQNUdzUHRvRnI5MTVwRXltZXA0NXZuT0RLVzI1RWo3Qm8?oc=5",
+"ts": 1796987599,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "5c2c1bbc8f40",
+"g": "gay",
+"t": "Punch the monkey dies aged one, with mayor saying he passed away beside his orangutan plushie",
+"src": "PinkNews",
+"url": "https://www.thepinknews.com/2026/12/11/punch-macaque-dies-2026/",
+"ts": 1796987186,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "56e1f9c98412",
+"g": "ai",
+"t": "AI is about to bestow income inequality we’ve never seen before",
+"src": "The Guardian",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQkxkVmFSU0VfamFtYnRBZjB6Vm9ncUJIamUyeHdMbDVTd1dLS21XOGtISjBrVUtoRUxxYU5qT3dUX1lrN2tqdXk3QVVrVnUzS2dlOUhjQ3BIUTFiTGVSY1JuV2RRTHVOcVFqRmRmeWdmTFo3bzBIbUdmTUs5SU5TS0V3Z0FNZw?oc=5",
+"ts": 1796986860,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "864bbd3e5e77",
+"g": "ai",
+"t": "生成AIに選ばれる情報発信とは？「AI検索最適化」を解説！12/25（金）好評セミナー「AI検索時代の基礎から学ぶ GEO・LLMO・AEO入門」のアーカイブを無料配信！",
+"src": "PR TIMES",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CSS1zdkF0VmlxNDR0eHFHZmlCQnNsQ2ZpX2s0QjNyYlFYbjJEYVJzNE1KMFJ4bFR6R2FFWi1wT3J1V3Y2allfWjFJWjlNYk10eTVDdkloUUpLazlIdmREY3pnMjJteWV5amc?oc=5",
+"ts": 1796986802,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "fe2a5fb4410e",
+"g": "top",
+"t": "楽天証券の情報流出 集団訴訟へ",
+"src": "Yahoo!ニュース 主要",
+"url": "https://news.yahoo.co.jp/pickup/6605883?source=rss",
+"ts": 1796986790,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "12427e82669b",
+"g": "ai",
+"t": "From autonomous cities to industrial humanoids, GITEX GLOBAL 2026 explores the next frontier of physical Artificial Intelligence (AI)",
+"src": "Africa24 TV",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY2hLeW1LcDgtRl9xZ2s3cHZtcWpwYldaRlAtVS1oQzl0dVhHS3E1SGNOdjFRRVJjRjRZVVFQNnExRFI4ZkFDdHNvUmpmeTUzVFI4cF9XNWpUWkxvcmhvMzNjSkMybE1lU29Oc09GZ2tNTl9IWlRGWTFLNzBKcksxVE8zNjRfU29aSGVXOXhXaURFZzFubHNQVk9wTWthaUxnMF93d1k5LTJJU1dNbHREVmVjbUdhN1NfdGR2UTU1T2ljN1ZuRlQ1cVVjRVBWeXdreXJzN3U1bnN3LTBBYmZVSzZ4OWpURlB4RWc?oc=5",
+"ts": 1796986460,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "d680a1d08839",
+"g": "fin",
+"t": "Treasury Issuance Lifts the Gold Price and Squeezes Stock Valuations",
+"src": "www.stonex.com",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUk1MUwzb19WV0FvakFaa2tDSWNBNEswNFJuVUExWXJabEpGMkpLVW1lR0ZpYXk2N28zMXpvYk9DX1VMZ2FpZnJZbU05Zm9fUGI3R1phQUJWVXpZUGs1ZFN5aEdqWkg0bHA4MFZKbVhPbFAxNE1qVEtBOW5CeGVlTnl1R1RpUDFzUWRVQURscG9DWG5rVkNSSllweVI0aVh6Qlc0UUZYdGl1a1E?oc=5",
+"ts": 1796986013,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "8b89d638d8d9",
+"g": "top",
+"t": "「転生」でヒットに グラスや菓子",
+"src": "Yahoo!ニュース 主要",
+"url": "https://news.yahoo.co.jp/pickup/6605872?source=rss",
+"ts": 1796985820,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "12b816af6b53",
+"g": "fin",
+"t": "Treasury yields slide as investors seek shelter from stock sell-off",
+"src": "CNBC",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KSzZhZElzZkxrMW00UXNRN2hneko2eU1HeXNRR1JsR1F4OThnYjFrUzdsQlFwOGtqZjBibl9yS3ljQjVDZWROWHV2VWtIeWFGcUZGbXFGeUxLZk1oRUdadEFhTWE1em9hN1VBLWdvWdIBdEFVX3lxTFBNMGZubG1rWFNNMS04T0xHVWdMcG1MVExHSVNubVBoNDFXS253MlhPR3JrZU9HOVJoSkxuYVBzd19lN01aeF9ZbXRZV21TQnhScEY0ZlllbWVBME04OG1wckZYSkNDYkpYdlNjdS0zZ1M0bk9C?oc=5",
+"ts": 1796985630,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "89fbf1db2460",
+"g": "chem",
+"t": "Mini-mRNA made without enzymes could simplify manufacturing for personalized cancer vaccines",
+"src": "phys.org Chemistry",
+"url": "https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html",
+"ts": 1796985607,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "f1bd35558f8b",
+"g": "ai",
+"t": "Australia says cyber threats 'accelerated' by AI after major hacks",
+"src": "Tech Xplore",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtdGI0Y1oyb3pybzEtcVdzbHlnbnFaMXhPV1BjY0wwUHRNd1JNQmsxekFtQXRZcEEtVFRPVHZrX3hzTTljLUxOMVlYM0VzcnpOeERXMXoybDFtVlJoUG5xeGs3enZaRXRZV183OFFLcUo3dkVqSk1uR0pqcFFVZw?oc=5",
+"ts": 1796985602,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "3687d3a35edb",
+"g": "top",
+"t": "Punch the snow monkey dies in Japan",
+"src": "Reuters",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG5xcEZlS2l0Tmk3NmFtME8yTmhOTnN6ek5LOE16MlZwWi1aODZsZllnV0R0NzhENjdXZy0wVkE1U3FDM3FVOWlfREVFeWRmajU1dnpEaHY5ZmtzXzh6aS1SNWs4Z3NPWlZrNWFPdzVKZzBhNDVKQ21ydE96QjFaN3JiYVR6TVhqRS1NSA?oc=5",
+"ts": 1796985334,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "da333708ea2e",
+"g": "top",
+"t": "防衛費７０兆円弱で最終調整 高市首相、財源検討指示へ―２７～３１年度、増税当面見送り",
+"src": "時事ドットコム",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJMFhueUpvUWt3em84MlBxN2dGQnduem1SQWFiS2JDRDZTU1NybUxGOHVXWlpXekdLd3RFMGFESUZNbDc5TldOS3FkYUItY09JRldKSkVveDNHVlg3cHlMS1I4cw?oc=5",
+"ts": 1796985300,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "966a429d18ca",
+"g": "top",
+"t": "東芝テック、過去の循環取引を公表 損失9億円を「組織的に隠蔽」",
+"src": "日本経済新聞",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96Rk9yMklyZEphOUQ3TXJjOXFkX0VjZ0pnZTExcHFPMzJHVDZJRXczeWp4Y3JvOWRwWU4tN09hQ0M0RGZjbmJ2Y05iTXc2emdFLXluYm1yTk5WUGtmckpGY0RpanVzWjZHaF8xVg?oc=5",
+"ts": 1796984428,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
 "id": "b1051dc075d2",
 "g": "top",
 "t": "加藤シゲアキ 体調不良で活動休止",
@@ -33,6 +704,17 @@
 "hot": false
 },
 {
+"id": "1c78f297f875",
+"g": "fin",
+"t": "Don't Look Now, but the Yield Curve Is Close to Inverting Again",
+"src": "Business Insider",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzR5MnQ1R1lqaEJnTkExaTBhMDROdm5zQ2tnYzZ3d2ltMk50SUtpblVWcUtvbTZmWC1tTkc4ejNuYTdqX1loTVF1V2FMSDMwYjh2NENnUlhpSVgza1JRSFdSLUlmQ0piTUdjeEt4b1ZoZTFaalNHSUNFcGVhWEJQcmtWWGtBdlY0ZWVCZXZrQ09LUzAtRTJDaUV0bw?oc=5",
+"ts": 1796983800,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
 "id": "01ce24a6bba0",
 "g": "gay",
 "t": "Trump says he’s ‘deeply attracted’ to MAGA radio host after ’40-year love affair’",
@@ -55,6 +737,17 @@
 "hot": false
 },
 {
+"id": "3f943a94ef3f",
+"g": "top",
+"t": "Column | Is it cheating to take a GLP-1 drug?",
+"src": "The Washington Post",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMDNhejAtSEpCY2F5SVEwTEpDNVJfOFRKZGNUMmpCNWdSNzc1ZWNzaDJ4V1pGSmNIWkxmNVJJUHAtaUZuNTMwTzh1cV9KSEVpYnR5VlRlTkg0ZGV6OVliNnhrdjFXUTdiZTh3cHR3QkhhUE52S3BhRGl1M1ZjakR2TU4xLXFoamM?oc=5",
+"ts": 1796983329,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
 "id": "cd0efdc287ca",
 "g": "chem",
 "t": "A chemical strategy for controlling magnetic orientation in solid-state materials",
@@ -62,6 +755,50 @@
 "url": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
 "ts": 1796983204,
 "seen": 1796984945,
+"lang": "en",
+"hot": false
+},
+{
+"id": "b07990a112fa",
+"g": "top",
+"t": "With a potential shutdown looming, Senate will vote on government funding bill",
+"src": "NPR",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMkluTnlQOU40MFpxMnNmODVVRFVRR3FhenFBRXNnU2FKOHlac1IwS2dfVElyNG8ydXVKV2FYSW9QekxlMTVYRlhpNXljQ2ItTkZWUjYwZ1o4ZDc2UklNOFpuU2dsY2JpWFFHYkhKUmV3M0QzQ0RkVmxnTkJkNnQ4QmhGOC1kek9JNng2SzdNOFhFMS1jMkJOUg?oc=5",
+"ts": 1796983200,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "1fdc9022e3d1",
+"g": "top",
+"t": "Trump administration turns to AI to screen civil rights complaints",
+"src": "NPR",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5",
+"ts": 1796983200,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "1f046211c1cd",
+"g": "top",
+"t": "Mississippi Democrats are looking for their next Scott Colom",
+"src": "Politico",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnI4MnlwSEhDVXhfcVlVY0hTS0w5eFE4X1RTWm1tNFozb1pmb1dlT2lmXzlwSE5LeVIxbC1SQkp3VktVeFFUQTRiV1E5bkwzMV9vd0pyZXlGa3Zlb3VNTWVONndIbkpTWU9ubExtSWpRUFhwMTVFTkpTR1lwZ1R0RkhONjV5Y3B4VERXTHFB?oc=5",
+"ts": 1796983200,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "35e79a07406f",
+"g": "top",
+"t": "Federal THC ban is a buzzkill for customers and businesses",
+"src": "NPR",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOME13Z2Z6NzQwMkpqWC1UbXZMZWpxbUVqWFJUT2RPeVlhUXR0R3A5em93TE9aVGV1X0hWQ3M0SUdISUJzbm0tT3JZWkpsSzNHdVpfbGswRERiUjJjUmh5bzI3SVA2TjN4UDBRSHA4TWZ5ZTBKSHVNMzVnMkc1SFdScg?oc=5",
+"ts": 1796983200,
+"seen": 1796994290,
 "lang": "en",
 "hot": false
 },
@@ -85,6 +822,28 @@
 "ts": 1796982600,
 "seen": 1796984945,
 "lang": "ja",
+"hot": true
+},
+{
+"id": "6b985648e1d9",
+"g": "fin",
+"t": "上場インデックスファンド日経平均高配当株50【399A】：株価・株式情報（夜間PTS含む）",
+"src": "Yahoo!ファイナンス",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jSWR3YllNeXQtbjQ5Q3dyQXF0ME40X0JXbDVqNDQwUXQ4enVVQ29GT3Z4djZ2UW01QjVUYUQ5RUNqM2NEQTlRUDE3LWVvZ1dlYUE?oc=5",
+"ts": 1796982192,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "32d18d44ad9a",
+"g": "fin",
+"t": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
+"src": "WSJ",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFdFMEtCcXJTVGxWNFhTdVlRSGJpMzRRZGYwVVYzNVdUaFN5dzVQYVY3cWliZW53VTQ1VVFiYW5mQUJOSjFkMXE1NW9fVVJVUkNBQWRfc25SNmlaYkNpOUtXcTBHTndkTHBlREk0VVdFLTQxcWR3eTVoLXNkUHFfY2JJNXQ1R1FwN3Bubw?oc=5",
+"ts": 1796981940,
+"seen": 1796994290,
+"lang": "en",
 "hot": true
 },
 {
@@ -143,6 +902,17 @@
 "hot": false
 },
 {
+"id": "bdcbdf39aeec",
+"g": "top",
+"t": "Mike Vrabel not happy with Patriots’ run game in loss to Vikings",
+"src": "NBC Sports",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmM3NGV3UjVSV1RYU1o4NnhxMUNHZWdNWFpzb3RuTU1nVXo4Z19ZakZBRnlLa0ZESVVNU0JkVG9lVkh3VnNuZFRnQ3BibDRzRXBZUk91X0tUTFQ3a2pwcVFWU0lqeHBrR05JcEhoWFRWOG1sSXVRUUZnc0t0OVBNaE15d3ZmUVBORjNsdXlueVVWMDk0emdEVVNqLXZ1VVZuQjlQeFNHSURkWXRET21ncnFYNEh0NHBWb0NmRXhWUHZwRHM?oc=5",
+"ts": 1796980943,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
 "id": "c7e5dd9507ef",
 "g": "top",
 "t": "【フィギュア】島田麻央が紀平梨花を抜くSP日本人歴代最高得点の『85.11』本人驚き＆コーチも思わずバンザイ 今季世界最高得点の圧巻演技〈GPファイナル〉（日テレNEWS NNN）",
@@ -152,6 +922,17 @@
 "seen": 1796984945,
 "lang": "ja",
 "hot": false
+},
+{
+"id": "15866c50fa7a",
+"g": "top",
+"t": "【速報】自民、立民は消費税減税法案について、参院特別委員会で採決することで合意した",
+"src": "時事ドットコム",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WeHNzRjZ2d0dvck80bGtOQkQ5YU05Mng2M0hXcHcxRGhVdjVTREhZdXRfd0luUE9sWldvMkY2bHRTR2o3T0Q2bVVCc1J2T1lYODUwVU9acDZJTE1uNUpTTmNucEZLQQ?oc=5",
+"ts": 1796980680,
+"seen": 1796994290,
+"lang": "ja",
+"hot": true
 },
 {
 "id": "26445a4b53b4",
@@ -198,6 +979,17 @@
 "hot": false
 },
 {
+"id": "2e900371e6c8",
+"g": "top",
+"t": "HISD accepts Mike Miles’ resignation, names new interim superintendent",
+"src": "KHOU",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQTM1LUh3aF85SU1hcEdTcF9odi1wOURidm9wcjV1SFB2SUp1al9Bd080SGE4d1piVFlRd2k5N3ZXLThGV2U5dHNmbTJvbXozcnhxd1BmMDRpWlFTR2hrbnJvMUZyQktrdnNiU1U3RGdGaVNENTNlMHJuZjV2bEI2dnVFUklhU0h5d3o0VVBvMHRCYjVtM3Bqa2ZqZnc5dVJjcE1fcm9WUHpPNzZSd3RyTzVNN081b19GQUR2Uk0xVUFRUW42V0JTSVRQeUZpU3E2SlBUWDNwbVVSN0lKbWc?oc=5",
+"ts": 1796980405,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
 "id": "1da5ec30e4df",
 "g": "top",
 "t": "楽天証券、情報漏洩で被害顧客に2000円 楠社長｢経営として深く反省｣",
@@ -207,6 +999,28 @@
 "seen": 1796984945,
 "lang": "ja",
 "hot": false
+},
+{
+"id": "dd3487d6bebe",
+"g": "top",
+"t": "13-14日 九州など警報級大雨恐れ",
+"src": "Yahoo!ニュース",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ycDdLUXV0ejl5Rm1JWnZ0LVkzeWR0NXgtdWVnYS1McFhtMy1fQXgtS0JpajJmTEg2NGRselB5M2NEWXQ5V09DZnpuMEV3OTFM?oc=5",
+"ts": 1796980271,
+"seen": 1796994290,
+"lang": "ja",
+"hot": true
+},
+{
+"id": "54a69a6daf1f",
+"g": "top",
+"t": "同じ日に注射の男女４人がＭＲＳＡ感染、うち１人死亡…香取おみがわ医療センターで院内感染か",
+"src": "読売新聞",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wQ0k1d1R1MFBMRGhPTENxV1VxSHREXzVnZ01YRkhMRzNUTTlFaUw1OU5aZ2tHLWZqS1otQ2JWeS1CdjN2ZXo3U2dFejZzZ194ZWdBaVoyOW1wcnplalFiN2xPWXU1dw?oc=5",
+"ts": 1796980200,
+"seen": 1796994290,
+"lang": "ja",
+"hot": true
 },
 {
 "id": "8183112a39d9",
@@ -238,6 +1052,28 @@
 "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRDMzdvNU5VUWN3enh2RlNub1lwRXFubTk2emZJTi0ybXJZbGJlcGhOYUh1MUJTWFVWai14TkdRYW9UTkhjdnlJYVNUOFlhbzJPY1l4NzlTcEJ5LVpIaExlamhoNTVlVEZ2M2RfMjJkVWFnNWtwWnJUNTVwN0dxNkYwOU5fTTdpWFloNDYwdi01dUdpVU1yWWJtbERRNWJtSGVidnFwUjdONVFM?oc=5",
 "ts": 1796979840,
 "seen": 1796984945,
+"lang": "en",
+"hot": false
+},
+{
+"id": "dbf1d75ed92c",
+"g": "top",
+"t": "東京大学を「国際卓越研究大学」に認定せず 文科省が結果公表",
+"src": "NHKニュース",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FZ2RnN2VFQWloUTk0NlJDd1p3MHdRRV9oSFhQNWF0NEZKR1hzTjI4N1dUTjlmZ0ZsNTJYTzRFTllTdWFpR2c1YXlndEdESjdyZG81Sy1WZ3YtZi1RZE0w?oc=5",
+"ts": 1796979710,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "b51724f01219",
+"g": "top",
+"t": "Chi McBride's Former Manager Wants $105K Settlement From His Estate",
+"src": "TMZ",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEM4cWhxcjY3SEY2amN6YUFMdV91aUc2OUxuRHpqQlgyX09DR2ZUY29vUEZEaXJrbnp6ck5HTTVqOGpKNDN6LWVjdzlwdmI0UThFQzdmQ1Y1RGMtZnRFRVktNU9RSm9HbkItQ0h4SDhDYjhoY2hkU051THNrd251Qk1ibEJIOTdCRFpPNUJJNTAtWXRJWm9KaDFSSmkyLWc?oc=5",
+"ts": 1796979639,
+"seen": 1796994290,
 "lang": "en",
 "hot": false
 },
@@ -275,6 +1111,17 @@
 "hot": true
 },
 {
+"id": "fd1e371aeead",
+"g": "top",
+"t": "早田ひな大金星！世界1位・王曼昱を撃破「もう1ゲームできるうれしさ」完全アウェーで悲願の初勝利【卓球 WTTファイナルズ香港】 - www.tv-tokyo.co.jp",
+"src": "www.tv-tokyo.co.jp",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ERFZyMWxMZEJlblJZaFhZQ1lNVFVCMlhuZDEzM18yTDl0cUpZcGtadk16eXVUYVRTMFhpQ3VoRDU0M2JGNW1LTUtXV3phc2lTcXlLSWMtcHNMQWdta2xVZEdPTzBqYjNJZDZ4dTZRbw?oc=5",
+"ts": 1796978364,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
 "id": "e96bb293373b",
 "g": "top",
 "t": "国にウィシュマさん遺族への賠償命令 収容中に死亡 名古屋地裁",
@@ -308,6 +1155,28 @@
 "hot": false
 },
 {
+"id": "0aa072932ca2",
+"g": "top",
+"t": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
+"src": "CNN",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpvcDNSamZYYURydi1yUWpudzRrdWVWUEhGaXpZV1RqYmdKX0RCTFV0Y0Y1UUw1NzRWNndZbGpxMkpCRENPc0lndXp6NE1pQTQ1TnpIbWJ3MmpyaGFnbnVSRkY4NmZtS0ZfdjF2djFyWHpmUEVzTUhjSDVrU25ZZEwwbjFBUTJfbmdn?oc=5",
+"ts": 1796977203,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "ddc68fb491ac",
+"g": "top",
+"t": "東電HD、株式非公開化案",
+"src": "NEWSjp",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CZTE1YllwaTdUaXJMZmNiTnNLOHAyRkNhRWl0R09lbnFzNjY0T1NjaWxhMW5NU3Y2Vjg2eTFSUVV5Q0VKS19CaV9sTC1Xdw?oc=5",
+"ts": 1796977013,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
 "id": "fc3aaa57b51a",
 "g": "fin",
 "t": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
@@ -316,6 +1185,28 @@
 "ts": 1796976960,
 "seen": 1796984945,
 "lang": "en",
+"hot": false
+},
+{
+"id": "2875c032b7c8",
+"g": "top",
+"t": "今夜の金曜ロードショーは薬屋のひとりごと特別編集版、約4分の新しい映像も……劇場版の主題歌は米津玄師さん、影響を受けた童謡は「チューリップ」「あんたがたどこさ」（LIMO）",
+"src": "Yahoo!ニュース",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fMk1zWHlUdlhxTDVyMkUzdHp4SHZldU0tQXdKSGMxdHROZnNYLUpBVk9mRzEySjJCZTdEWF9lNUFrS19Da2RuTUtXRGdUMG8xVVV5VTl6ZURGczJ1ZXlac2pvY293TF82WUVrRzRFN3lrWmZrZV9udVV1dGtyaWs?oc=5",
+"ts": 1796976960,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "06542d0df05f",
+"g": "top",
+"t": "ホテルで喫煙→補償料3万2000円を公費支出 松尾統章県議「初めて聞いた」 羽田のホテルで喫煙「夜中だったらあるかもしれませんね」 カタールの喫煙も“自白” 福岡県議会（KBC九州朝日放送）",
+"src": "Yahoo!ニュース",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XcUkwQTdMdUYycndqTTl4YXBnYUFMTXNOeS03S0thWWVCQnBDOFVzWTBTajJkdUhqR3N5ay1kdHBhT09SMGNJT3FZWEVYZGgwRElYOVc4c3BzdHRycTU4a05QRUY0MUU2WVJRQm1mbVlVSS1DdDRvLVRTMFI0TmM?oc=5",
+"ts": 1796976380,
+"seen": 1796994290,
+"lang": "ja",
 "hot": false
 },
 {
@@ -407,6 +1298,17 @@
 "hot": false
 },
 {
+"id": "a96696613fa3",
+"g": "top",
+"t": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+"src": "Axios",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Cem0wdlFIbmFLWEtCNlNHemEzeGtNejRJaU5qanlvM0JCcVRNZm41RzFlcHN6YmtkcEhFeFVBOVR1eU9rVmtIV1kzWTNxWUxsWjhaUUZPZHhDRXlITy1sQXBpUGlSam1scmZqMEJiZU16N2hIaWYxZkc4MW8?oc=5",
+"ts": 1796975290,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
 "id": "e3da2b1cc78f",
 "g": "ai",
 "t": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -429,6 +1331,17 @@
 "hot": false
 },
 {
+"id": "9e48710c8964",
+"g": "top",
+"t": "ネタニヤフ氏退陣で…私たちの暮らしや世界はどう変わる？ 「イラン戦争再燃の可能性が大幅に低下」との見方も イスラエル・アイゼンコット新政権（TBS NEWS DIG Powered by JNN）",
+"src": "Yahoo!ニュース",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40Z21ZSHVDWmhvTE55bnN1S1k3MUZudzRMNmdMY0M4MjNYTG5YU2xBOVM1TkpxYWlhT2QwWnRGeWFUdUlhZjRiUFVYd0dhZjJCOVN4OUhUcEhJRmU4cEl5REhxRWQ1UEEtZjhOM3VLQ3BPUFBhamo4TkpRQk1nRkk?oc=5",
+"ts": 1796974288,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
 "id": "f50893b8b0b3",
 "g": "ai",
 "t": "［今週のリリース情報］ローカルLLMの構築と業務活用を学べる実践書が登場。ChatGPTによるEC運営やExcel VBAのAI活用ガイドなども発売",
@@ -447,6 +1360,17 @@
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sbmtkdUJkQjdjMGluWnFjeVZsSTF3STV6VE5PdzdmdGJfd1doSjdXSk5mZURCdERnZERUZXJSRG1DUlhESnZvdmJ3S1JxM2pxV0JOQXBvaHg2N2VOX2pzVnh3V3BwQVlj?oc=5",
 "ts": 1796973789,
 "seen": 1796984945,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "fe645ff4d6e8",
+"g": "top",
+"t": "「地方交付税の見直し必要」という小池都知事の主張、税源の偏在是正へ「論点すり替えだ」と埼玉県知事が反論",
+"src": "読売新聞",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DRTNsOWNQd2xQTzRxQmNRQWo5dGFIZEU2VGwwa2dQcFhsQWF5WnJHNHI3cGN0OWNDNVplcUs5T0d5STRmM3hoMkUtdWFNZ2pldXZ1bzcxMllFUENTSm1xQTFqT2NOdw?oc=5",
+"ts": 1796973600,
+"seen": 1796994290,
 "lang": "ja",
 "hot": false
 },
@@ -480,6 +1404,28 @@
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZd1hyaXRwWUh5cy1pYXVNNnlfWUZTZ2hfUmJUNmJ6ZkNNMDhGWk5rZ1lkQ0YxS2dldUxjRm5YLUFmLU5zZVQwb25yU2xZb2tJY3pIOTB4M05vd0RzTnVLbzdjMEVnV2hDa2VBQQ?oc=5",
 "ts": 1796973117,
 "seen": 1796973682,
+"lang": "ja",
+"hot": true
+},
+{
+"id": "5c3164749019",
+"g": "top",
+"t": "Trump seeks adult prosecution of minors for violent crimes in new executive order",
+"src": "Reuters",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDhXS0ZGbzZFNjh5b1E1VzFWVER1RGNhUTZiUXMzRnd3ZGMyNUZvd2xkMlNkMWJsem1MTENtY2tCS3U3eDI3YjcyaWg0N3hUZ1lDUldzRG44UFlBWm45ZjlCWUxZMkk1c3YwVnNjZWhJRXNrSTJKbjhER2RyUEI2X2dJZmZFMnJxTXhEeGt1dTQ3Tk94VUJzVjRKdjZwU1QxSHpMUU5KNEVBQVBORlBrSGVuWWZ5UXhoVEg4NzJ4NS1xdw?oc=5",
+"ts": 1796973108,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
+"id": "fe025a8fada8",
+"g": "fin",
+"t": "為替介入は水準で？ 過去のルール当てはまらなくても警戒 ヴェリタスEYE（12月11日）",
+"src": "日本経済新聞",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYSktGWVF2WEk5clgwTDJjeDhkNUlKQVE0aENsS0dsNndDQWphWFVGMUU2MVVZLWFrYWV0RTBzSUJKSWtqdHBVb3lyZmxVeU8xVjk0WTJ0RFBRSHBKYmtRNm55NmFKc3ppTHRxa01xeWNoamhiOEUyWjFpSVpvUQ?oc=5",
+"ts": 1796972975,
+"seen": 1796994290,
 "lang": "ja",
 "hot": true
 },
@@ -748,6 +1694,17 @@
 "hot": false
 },
 {
+"id": "00bf56ec9f16",
+"g": "top",
+"t": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+"src": "The New York Times",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVk1TUtPaEFEcmY0NklsS1BHOTQ2Qkl3ZHVQM3VBMXM2T3NzcDFFR2FoRHhkbVhQV0R4RktMNmM2X0RhMmpua0VEMnRDVjk4T1dqQXRfZnF0N3RzNHNkeFNkTFJITV84eGhSb01SeVd1MnBKR0tscmRKMDJYaUtBbkF3?oc=5",
+"ts": 1796970568,
+"seen": 1796994290,
+"lang": "en",
+"hot": true
+},
+{
 "id": "bc53a8b5308e",
 "g": "top",
 "t": "【卓球】早田ひな、中国・王曼昱を撃破し初戦突破 フルゲーム激闘、逆転勝利 追い込まれた第6、第7ゲーム光った強打 ＜WTT ファイナルズ香港＞（日テレNEWS NNN）",
@@ -755,6 +1712,17 @@
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtSENxbDJOQmhnc2ZmbVI1Rjl3bkJlT1ByU1ZRZTVxZ2N4WWZTRHNMMDR4clZuZkpfUC1hMkEtUkl6WWl1UkhpZ2dWNnZ0aHExTU43UFRQRDlrb0F3N1cyUG5NbFBIcWZkWDR2SnhrejFOdmVlQWZYa2pnQTVuTTQ?oc=5",
 "ts": 1796970360,
 "seen": 1796973682,
+"lang": "ja",
+"hot": false
+},
+{
+"id": "8e2b1da1d5fb",
+"g": "ai",
+"t": "ネット通販の買い物、検討に「生成AI利用」は世代問わず4割台 20代は検索での商品比較・公式サイトを見る人が少なめ",
+"src": "Excite エキサイト",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FcXFoLTY4emlrSDFVWkJXUnRqVk9zczUwQ25GNzQ3Q1ctYU50R0VGN0RVY1hsVUVFMjBkbUdTb0tWNkR2dUdxWjExREl3allpZDhfbHZRTHdGNjNW?oc=5",
+"ts": 1796970180,
+"seen": 1796994290,
 "lang": "ja",
 "hot": false
 },
@@ -812,6 +1780,17 @@
 "seen": 1796984945,
 "lang": "en",
 "hot": true
+},
+{
+"id": "31216f8f01c9",
+"g": "top",
+"t": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?",
+"src": "The Motley Fool",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTDhhTGhOcS1oWG9DMHVsWmwwNm5jSHR3eWo5eThNUnBBRExnNE1kd2pEUDJ2ZmRwako2R21Kd0JqR21BNVNiNEQ5MmlDOXJiUHVXclBKclJYYTE3c0ZOQ3NjM1NSdXFwejlkbU5ucEt2bktJXzhfUVlENEUtVWhWd3lrNDZtOHlmZEtZSHp2Z0J5dXhvaktVQm91VjNoaUlUMkpGeUl6LTFBMks1ZjV5VFYwN2hUeEg4cWtmVFE1WWZDNGZuTmxYc0JFcw?oc=5",
+"ts": 1796969222,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
 },
 {
 "id": "a4bcefddf45b",
@@ -979,6 +1958,17 @@
 "hot": true
 },
 {
+"id": "485918372698",
+"g": "top",
+"t": "NFL Week 14 schedule, predictions and more",
+"src": "KCCI",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWNWtXTjI2cFF5bXFvMlBYVWM4UUpnbG5TQy1xcW1yUlVuS1JnaWRFSVN5U25QQ0dzdE9RTmtvX3FfNnRIOW9RbnRhXzI5akdwcngxNDV1eUtkYTN4ZlpGcks4bnNKMFN0X2w2b3Rmcl9wR0NpWUIxNVBn?oc=5",
+"ts": 1796966520,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
 "id": "0bc72261a12d",
 "g": "top",
 "t": "Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week",
@@ -1111,6 +2101,17 @@
 "hot": true
 },
 {
+"id": "09a99b23f038",
+"g": "ai",
+"t": "東洋建設、生成AIと散水装置を連動させた「粉塵判定・抑制システム」を開発",
+"src": "IoTNEWS AI+",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nU0g5M0xXQkRaWllYc3dXd3kzTjU5Z2FWN3U3X2NRMlNyWVdOdzJ6Z0FGN3ZKMm1zS01kSlN1Y0hBcFBCcExaSUZEODZ4b2I30gFWQVVfeXFMUEdQdWFCR2pMZy1mSlVBMkFKVzNZcmlJczRiaDYtOVYtR0ZHdEk4ZTV1LUNwRUJlVWtEYTVST1NuclZnLU5vMnhoX2xVVjlvWUNJLXNvMGc?oc=5",
+"ts": 1796964670,
+"seen": 1796994290,
+"lang": "ja",
+"hot": false
+},
+{
 "id": "6f4603ccf43b",
 "g": "top",
 "t": "【更新中】訓練で大分空港を離陸した小型機 連絡取れず海上保安庁などが佐田岬沖で捜索中 20～60代の男性3人が搭乗",
@@ -1141,6 +2142,17 @@
 "ts": 1796964055,
 "seen": 1796973682,
 "lang": "ja",
+"hot": false
+},
+{
+"id": "ad2c9d6a4a10",
+"g": "top",
+"t": "Justin Timberlake Details Britney Spears Breakup, Admits He “Should’ve Asked More Questions” About Janet Jackson Super Bowl Fallout in Docuseries",
+"src": "The Hollywood Reporter",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaC1hZlBuTml0ajF1Um5tR2pNVzdqSjdQbTVRUlVqYU55OV9xT0tfUXNWQnVhWXlZcS04VWd3YWFiTk93cXhBMG9TMXZuZjB2Rjc1dkc4MklRY0FqdlpzbnJOYjVCbGtaRWU4ODRiTFF4dUVNMzh3VGV0YzVFWUtzRHVIUUdkR2phaFA0TmRqLXlJOTdGN2w0NG53Sm1aN3FlaUM4Nm9qRjVlZ1dUdHNJOGtZZnpHRmJlZkNJ?oc=5",
+"ts": 1796964039,
+"seen": 1796994290,
+"lang": "en",
 "hot": false
 },
 {
@@ -2024,6 +3036,17 @@
 "hot": false
 },
 {
+"id": "c56664f37fe5",
+"g": "top",
+"t": "DOJ charges UFC fighters with rigging fights for bribes",
+"src": "The Hill",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUY2Ml9jUEUyRTUwaEtKUFdScHNacEhYbjVxdloweXdiLVQ3b25aVGVwZUJNM0hmRDhEWjEwOWVlRnUtVHdjT19NMHpVV1lTWFlOOGVkZjNpejFSc0k1VC0wcU56U21NeUhlT3JIU0QwM292U3d4MnB6NXVNWUZfT09PU1FjZmdxM2fSAY8BQVVfeXFMTU51NmRTN2ZvOVdYLU5lSHBiVTMwUG5KMUJHMVJrMHUzN1VjSTVhVElrVEQzUGZHUjFNei1ubzdzQVBmOEl6aUhEQUNxTEFpZkZqUVNSS2xpNkF0aFFvRG1uMzV5SW00SUNnbnV1VElwbm53bzBOemk0T3FTbHcxRmthZFpxYUZuUS1jVFo1OEU?oc=5",
+"ts": 1796952420,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
 "id": "6833aaee2a2d",
 "g": "top",
 "t": "「ストリートファイター6」，追加キャラ・ティファの配信日が2027年1月26日に決定。格闘と魔法と駆使したバトルスタイルにも注目",
@@ -2086,6 +3109,17 @@
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmRVcWdSSWlma0lOOGFmUXdCREdhTEExdWdkRjBDYWZJeUhod1FXTkZtRlJjWDJpdm5DNDdydEprbmpqZHZ6U21WVnd5dW5pRXhVMVU2NjY1QTlqNlhRRVhDTHg2M3lJTExOblNncXp3LVNTRGk2LW1hLUY0ckNQTjlnUmpaZFprQWRUem5SU3NwQlpoTkRyNFFESXRESkFPV3d5amdINjROaWxEVnh4YXBZRUg3QQ?oc=5",
 "ts": 1796951940,
 "seen": 1796973682,
+"lang": "en",
+"hot": false
+},
+{
+"id": "d13b2bc53289",
+"g": "ai",
+"t": "Congress asks for billions for NSA after encryption threat briefings",
+"src": "Politico",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2pqWjJHSmJsMTBudFhCWEFveF8xYlNKdjF3ZFRDNGhtbDhSaElBOVdMUHEtNE41VW1fM0JtTmJibjlDQjBOM3hkUUtud3ByRW8ydmhUSlpIUlhFRnRHeEo4d1BQRFlJU3JYakFRUEFNRE5rNHhOUGFRTjRXb1JJRXNUeVNJektWTElMR1VCck9VWmdQSWhsMXhDdw?oc=5",
+"ts": 1796951940,
+"seen": 1796994290,
 "lang": "en",
 "hot": false
 },
@@ -3001,6 +4035,17 @@
 "seen": 1796950385,
 "lang": "ja",
 "hot": true
+},
+{
+"id": "28877f72bdd4",
+"g": "ai",
+"t": "NDAA proposals would require DOD to reveal unsafe and unintended AI incidents",
+"src": "DefenseScoop",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTElyRWp5NjhJdWRBVkl0QVpqajBpWlU3VkU5dTZHbGpaSDNBVUNwZTktbmRaQy1UTGtGSXNzSFJOd2wxdGhQN2hwWHlVVTZtcF9FeWRFbjNTMk9PZVdQQW9jczFieWZsZHZnN19VQjE2cmJ4amJDTkJVVlBRd1J1OGlHVk55eE9Sa3diNnJuR3dvWUU?oc=5",
+"ts": 1796943908,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
 },
 {
 "id": "38a33005fe3f",
@@ -4290,6 +5335,17 @@
 "hot": false
 },
 {
+"id": "1c9ad915c159",
+"g": "fin",
+"t": "The S&P 500 tumbles 2%, and the Dow drops 1,300 points in a near wipeout on Wall Street",
+"src": "KJCT News 8",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVR4d0lFblh4ZkI2ZmMxZ0dya1lFVWRYVTRGZGFERDlreWxMTVY0Q1JPakVLcGlzWUlOSjBlUG9TQ0tfblBZUEkwNWkzZTNnT01YM2dsYlRwN1pVUDJYUzN1WDgzXzh3bGV4STBsdXZSODFxMjdwVGRPYVU3bWxobkFnM1R6YlFHbDROMlRuYnYtYno0N09TRE9iTzNwblB0VGVnM2JOZGVQQi1Td1cwUGlYVWhRdw?oc=5",
+"ts": 1796932360,
+"seen": 1796994290,
+"lang": "en",
+"hot": false
+},
+{
 "id": "ccdd42212d86",
 "g": "top",
 "t": "James Cameron Inks Film, TV Deal With Skydance, Where He Will Direct Two Tentpole Movies",
@@ -4506,6 +5562,17 @@
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dTN2NFhTN1dIV1NPazlrdW50YjE5NDJCdmROOE0yaFlhYjA3VlVvclkyY0hNa0xpRy1ubkNWNUk5YlQ3b1M5X2JFb3dtTkF2Qld1Y2dyMVpnclQ5dUltbDhxbnpDUEZHR3oyQzhoVi1rQXZCNUNNRm0xMFo?oc=5",
 "ts": 1796928810,
 "seen": 1796929166,
+"lang": "en",
+"hot": false
+},
+{
+"id": "c5d255c6f504",
+"g": "top",
+"t": "Everyone has been getting sick. But Baptist Health doctor says there’s no ‘mystery virus’ behind respiratory illnesses",
+"src": "News4JAX",
+"url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONENpRlB0bFh0WE9SNF9PMUJqaTNTVE5HaEdMeVFySXhRWEowVUJ4V0ZPM2pMeEJWZkE0WUJGWXpVdTVQUkdsemRWdHJZbDlid29jUXhjZmQxWHdWODBWQzJCdkRXSnhpMVNNTzhhZ0wzUWpJeTVHSzVLRUxDVHBrbVBTenpvbDZUQ3VTVlM5V2RFSERuZ3JUbHgyTHFmRVNRSXlyZGJpYkxJZ2dlWmVpVXZnN3dEbjNlcl9xdkx2QlN3c25zbEQzaklPaEVsVjlZZVYxcTR5czdkQ1RCMGIwYi1ray05eWJNdVJSdXRiR2ZwcjdY?oc=5",
+"ts": 1796928734,
+"seen": 1796994290,
 "lang": "en",
 "hot": false
 },
@@ -33275,17 +34342,6 @@
 "hot": false
 },
 {
-"id": "cbacc3dbc3bd",
-"g": "top",
-"t": "時計を傾けると貝のリングが浮かび上がる！ シチズン「エクシード」の新作は、白と黒の貝の輝きと月の満ち欠けを楽しめる限定2モデル",
-"src": "au Webポータル",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HZ1o2dzZ6SVdXVUp2S1otWDc5aTZlVjVfOTc3UkhvTC0tSzJ6aUZNVVM0X0NmN0dYVGRJaFY5NXhpY1E2Q0xqMDdkOFNsaEdTNm82RVpESmp0ZUtMYjI2b2F4LWhYelhZSHFTU1J3?oc=5",
-"ts": 1796649000,
-"seen": 1796658706,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "edd4ea0064b9",
 "g": "fin",
 "t": "U.S. Treasury, Eurozone Government Bond Yields Turn Lower -- 2nd Update",
@@ -33319,17 +34375,6 @@
 "hot": false
 },
 {
-"id": "57d11d0b8f19",
-"g": "top",
-"t": "中国に過剰納税 共同通信が認める",
-"src": "Yahoo!ニュース 主要",
-"url": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
-"ts": 1796648714,
-"seen": 1796658706,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "3fd93c8983bf",
 "g": "ai",
 "t": "Nobel laureates join Pope Leo’s call to make A.I. a tool for peace",
@@ -33347,17 +34392,6 @@
 "src": "Pan American Health Organization (PAHO)",
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcWRQaTNieDhDWGVKbmlTLXpPWkM3MzZvc3RjcUZCa2h6R2oxb1MySjFsUmcxajg1ZGRZRmozazFEWUJLVG00Vmx4TVo3NTRLWUpHVl9nM1R4RjRtVVY0bTF4NmVMRHh3LWFFZDU0dDVXSVBfUGZhN0N1QnF5dUk1SUFTRm1xSGR1Sy1FTmdZeUpURGc3QXFJX29YVDhJM3pleUZxTmRIUl9nanRueXgtQl9fa25PQ2ZUZ2hHQWJVUQ?oc=5",
 "ts": 1796648413,
-"seen": 1796669400,
-"lang": "en",
-"hot": false
-},
-{
-"id": "6bd0331d0b97",
-"g": "top",
-"t": "New York Times Co. to Buy Letterboxd for $330 Million",
-"src": "The New York Times",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0Z4R0ZMMHd3ZWdCZ25sdFZYMVVPU2lRQm9pT3kzOWZiNU5lbnZLbUZsZkZYblFyLXc4ZDIxWEtHUUdBdDFHVnBLN0JqRi1fc29RTThuS3ZzZjNkMkpvQ0tFNkI3d0xKNnlMWkpyd1pCZERILWhBUTJ1cHRsOVJvRUN4Y1ZqcFdLY2VBV28tdw?oc=5",
-"ts": 1796648406,
 "seen": 1796669400,
 "lang": "en",
 "hot": false
@@ -33396,17 +34430,6 @@
 "hot": false
 },
 {
-"id": "5b0cc08481cc",
-"g": "top",
-"t": "アップル、AIエージェント向けアプリストアの導入を検討",
-"src": "Moomoo",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82S0UyTHZUNk1yRmN6a1RFaWpHdmVBSDE3enVNbERRdVBqelI0dFI1RmtNVXVsdVVVY2piSE95aFFqWEEtN3dmQW45NGt5WndjLUoxa1JDMDRiQQ?oc=5",
-"ts": 1796648042,
-"seen": 1796658706,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "7937eb298462",
 "g": "ai",
 "t": "To run large AI models locally, look to the mini-desktop",
@@ -33415,17 +34438,6 @@
 "ts": 1796647794,
 "seen": 1796658706,
 "lang": "en",
-"hot": false
-},
-{
-"id": "49bdbafdab3a",
-"g": "top",
-"t": "仙台育英・星よつは学生コーチ兼マネジャーが立大スポーツウエルネス学部に合格「将来は…」",
-"src": "日刊スポーツ",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kaThnS0dOclFvUWlDbDQyX2E2V09DcGJ1bDlldkY0YVgxVDh4V2RaVk9IZjJNQkxPaTR3THBnVnRQV1M1U1RXNmp2SDF1bkhZeC1rQWxKYjBDb2dmRzgta05zQkRScEItRjBWVzJpMnfSAXhBVV95cUxOc2Z6QVVyY283Xzh5ZGM1UmhDNGVfYnNmc1h4SmRZY29SWjRCbXFfeWNoTFMyUk1xNjEzRE9FZ0tIaGVSbFZZQnJsTmIxbTNra296OEQ0X3d5YkUzM2xGaUk4bkFuQ2JJRjVrSHczOHltNGh1ZEdISUg?oc=5",
-"ts": 1796647774,
-"seen": 1796658706,
-"lang": "ja",
 "hot": false
 },
 {
@@ -33473,17 +34485,6 @@
 "hot": false
 },
 {
-"id": "72443ca164e7",
-"g": "top",
-"t": "iPhoneに乗り換えて1カ月。Samsungユーザーが確信したAndroidに戻りたくなる理由",
-"src": "ライフハッカー",
-"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXVJSzE1VF9LRDItZzVMVkU1MUxjaWdXNF9ZNWNOdDBIN0l3T0tDUGdXQXowUU54cjREODJpWU52QVdfc09NUklyaDMzTUVQdERFenhJeTl1elRidkRRSHR5aUFVMnVOOHVXZktkQjFBSXk1UDN0bG41ZVRoZFU2UFlnRUd3YmZKRUNLNnJkYzNfZWlvQjZWNV9rVkc2MExjY2pWOUFVNDl1RWxHZXc?oc=5",
-"ts": 1796647500,
-"seen": 1796669400,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "1d4aabcb4cb4",
 "g": "fin",
 "t": "ドル円１６０．４５近辺、ユーロドル１．０８７０近辺＝ロンドン為替",
@@ -33492,17 +34493,6 @@
 "ts": 1796647423,
 "seen": 1796658706,
 "lang": "ja",
-"hot": false
-},
-{
-"id": "a147d3731674",
-"g": "top",
-"t": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session",
-"src": "WSJ",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5",
-"ts": 1796647200,
-"seen": 1796647748,
-"lang": "en",
 "hot": false
 },
 {
@@ -33525,17 +34515,6 @@
 "ts": 1796646805,
 "seen": 1796658706,
 "lang": "en",
-"hot": false
-},
-{
-"id": "8153a53ffb91",
-"g": "top",
-"t": "さだまさしが減量 秘けつを明かす",
-"src": "Yahoo!ニュース 主要",
-"url": "https://news.yahoo.co.jp/pickup/6605410?source=rss",
-"ts": 1796646679,
-"seen": 1796647748,
-"lang": "ja",
 "hot": false
 },
 {
@@ -33572,17 +34551,6 @@
 "hot": false
 },
 {
-"id": "d8b67e5c212e",
-"g": "top",
-"t": "Why Your Next Set Of Tires Might Have Bluetooth",
-"src": "Engadget",
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4c3JrSXEzZkhDdERrdkhEUzl3X2haa2dCV25SRDQzN05mcXNJVm9vXy13bWI3b0FoUTZTS0FyYW9TRDJRdXhfQjFfZUZoZDlCakw0U1RMb0YwZzlIQUNoSi1SQ3Z1NEVvRXhrMlFhQl9sUQ?oc=5",
-"ts": 1796646600,
-"seen": 1796658706,
-"lang": "en",
-"hot": false
-},
-{
 "id": "719abf88ff55",
 "g": "gay",
 "t": "累計25万部超えの人気漫画が鈴木仁＆押田岳 W主演で待望の実写化！「お前のほうからキスしてくれよ」Blu-ray＆DVD BOX 2027年3月24日(水)発売決定！",
@@ -33602,17 +34570,6 @@
 "ts": 1796646505,
 "seen": 1796647748,
 "lang": "en",
-"hot": false
-},
-{
-"id": "861799c393cd",
-"g": "top",
-"t": "テスラとSpaceX合併協議打ち切り",
-"src": "Yahoo!ニュース 主要",
-"url": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
-"ts": 1796646470,
-"seen": 1796647748,
-"lang": "ja",
 "hot": false
 },
 {
@@ -33649,17 +34606,6 @@
 "hot": false
 },
 {
-"id": "752499a770cd",
-"g": "top",
-"t": "中低所得者への支援金、高市首相「１人あたり最大１０万円」…対象の年収上限は４８０万円程度",
-"src": "読売新聞",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GRml1bFc4czdXNmNaZTZuZUE1bWVVSGl3UklZUHlsV2tQZkpGemtzV051ZG9VVjJzdU5LeFJfRWp1SmFPcGlkdUFRY1NoOVFmcThGQzRWcGprVHRVMFlaRHp5WEd0UQ?oc=5",
-"ts": 1796646000,
-"seen": 1796658706,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "adbc50779a94",
 "g": "ai",
 "t": "Morocco and France discuss AI security, data centres and digital infrastructure development",
@@ -33693,17 +34639,6 @@
 "hot": false
 },
 {
-"id": "aa5ab9161f49",
-"g": "top",
-"t": "夫と別居でマレーシア「母子留学」→１年後離婚の４６歳タレント ２年弱で帰国へ 来年６月「また日本拠点に戻す」と報告",
-"src": "Yahoo!ニュース",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vOGprYUlHeGdHeUJFYjIzbWdUaHA1ajRsUkZHX0JQMlhfem94cXhtU1RKR2hJQTVwRFBVcjhMYkV0RW9LSGpmU2REYnN6Vjg5bHF5WkFCMExXTWFhUE1iSW9CSXBvbVVPWnYwUUFpVzBiMHU5d25jUXNuTVA4X1k?oc=5",
-"ts": 1796645812,
-"seen": 1796658706,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "5b4d23c9bf7b",
 "g": "ai",
 "t": "OpenAI and Google dominate artificial intelligence in the United States, while Alibaba and DeepSeek drive China’s progress with new models",
@@ -33715,39 +34650,6 @@
 "hot": false
 },
 {
-"id": "06c076e029bf",
-"g": "top",
-"t": "公費訪中、蔵内氏「専決」で強行 事務局反対「県民に説明難しい」（共同通信）",
-"src": "Yahoo!ニュース",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWMWtvNzhlRVNjazlqQ1dtRll0SjdDX21KZE5fcTlBRjFSbTEybGRHVF92VlVJcENJb0lYa3MzdHpyYlZ5dUNaYVBCLXNxZl9yZ25ZQkpkUDBsT21Sa0hrWkN1amEzblJiWnBXR2I1MVh1X1I5Y01fVERjU1BjaVU?oc=5",
-"ts": 1796645493,
-"seen": 1796658706,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "5729be62ca05",
-"g": "top",
-"t": "テスラ、スペースＸとの合併協議打ち切り 条件で折り合わず（ロイター）",
-"src": "Yahoo!ニュース",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KYlJtZ2xVNUxSM3pxT2RIRlhJYmdrODc2dXg0ckZvT01jTGdmRC1PV2RYamMzNTVwanV0NHhldzBQdUdfUjFGc2ptUm5ub2lEVzBGY1pKWnI0ZVFwd0pFS0d6bWtkbEFsekpzSXBiOVpZcUJ1aDVOelRaT3ZKLW8?oc=5",
-"ts": 1796645442,
-"seen": 1796647748,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "23bb34072a2f",
-"g": "top",
-"t": "所得連動給付「年収上限480万円」 対象は3400万人、首相表明",
-"src": "日本経済新聞",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94cGc4SThpMHBOR3ZiaVVqWEZHS3BuNi1ETTUwVWlNTmZjX1VjYlN1Q0RQRnkyZFJFdUM5WVBFZ056N0ppVjEwVkxJZ3ZoeERzYnZKUW1ESVl6YW5pSmhWM1ljenVVZThLY3B4cw?oc=5",
-"ts": 1796645400,
-"seen": 1796647748,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "92ea8908015f",
 "g": "ai",
 "t": "Technology will set us free. Technology will destroy us",
@@ -33755,72 +34657,6 @@
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMFFzdVJuczlOVUdTMWtUU1E1R0xqT19BV0RQQVdOUGVaYzJsR1JZbXFLaEZ3VGZ2d3pWejR5QTY5VWEzYlBab0tXZDQ5aUdhZjVoTGJyNHBmd2t4NW5GWEhQaEE2QVdwZHNfZlh6SnQ5LXQ1V0paVl9QbXBtel85ME81dWhxemc?oc=5",
 "ts": 1796645399,
 "seen": 1796658706,
-"lang": "en",
-"hot": false
-},
-{
-"id": "3a3e0dee2bec",
-"g": "top",
-"t": "Search for Malaysia Airlines flight MH370 resumes more than 12 years after plane disappears",
-"src": "CBS News",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtTVFYcGlFUC1XWExOT084MTBONkVPWk1MRXh6LWQ4RmQ2VUk3ZWpXenlhd0tCbEUxZXpEc2YtVzBJay1XSGg0MmZnNGVITk00a1BWaVBKaFFrLUgzUEItRXI2blVETDZTUl9CRFhVMTR0TjVKRTFwckRB?oc=5",
-"ts": 1796645280,
-"seen": 1796647748,
-"lang": "en",
-"hot": false
-},
-{
-"id": "c85b4033f59b",
-"g": "top",
-"t": "公費での訪中、議会事務局幹部反対も蔵内氏の「議長専決」で支出決まる",
-"src": "産経ニュース",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rZTJMX3U5emp6VUpzTFl6ejdwTGVuSkdlQzEzMEVCREhTRFZ5MGpaMDR2YmF4RVluTDNhNmY3SnhSQVVFWk1BbU03bjdBczYtMUE1YjlxQ1B3ZnAxSFIwNFBfb1pzVTM1aUJxblN6dzJkNlRhMHc?oc=5",
-"ts": 1796645241,
-"seen": 1796690639,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "ff5d112b2308",
-"g": "top",
-"t": "東京都・小池知事発言に日中友好協会が抗議声明 「差別的で言語道断」 中国人逮捕巡り",
-"src": "産経ニュース",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PM0VoLUNxNTA3bThweTJDdVdCOEx4NlNfdXR4Q1hhcVR0X2pVcjJIOU55VVMtWXdDeU15NHFCbm4yektlLTgweFl2ZGlXQlVBUktiV19fc1JtSkp5ZmJkQmlLcFhzX0stNzAyR0V5a004a0V6Qmc?oc=5",
-"ts": 1796645204,
-"seen": 1796712705,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "edbe571df1e5",
-"g": "top",
-"t": "「ハワイ視察でゴルフ」証言の福岡県議、移動・食事代など不正支出分を返還の意向「軽率だった」",
-"src": "読売新聞",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FeGZzTEh0STBKMXlNVnh0ZVZEanlFS2xKR2RNaXlTT1NxTVhGUktIeUlNQzRfanVpVjFHb3hUN3c5QUhPRUlZYnZwUlhUQ19qS2tuakN1b1BTUDk1TE41LVNoTkpnUQ?oc=5",
-"ts": 1796644980,
-"seen": 1796669400,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "c1f458f3bac9",
-"g": "top",
-"t": "Democrats eye AOC to replace Schumer and how Israel’s foreign policy may shift after Netanyahu: Morning Rundown",
-"src": "NBC News",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFlabkV3NmM1WE5IY0NPY09nZWRjbDZqQml5VVRLVEg3ajlDRjlqak1uNVhrMndDa2JuaVZXRmZsNElvNGZrOERzaHFFdXVtb09JWXhuWVJJZWJ5cEtDcnRYYk9TakI5ODVvMTJ1SFg4UWswOEpOQmdIRkdrWTJ1alR6RGwxbG1UcndEVDVJd1N6SG1UVzBBb012QmEzdHF2LVFLV0xJa3RFd0RDRGt2LUJFX0VkQUFPQ2c?oc=5",
-"ts": 1796644914,
-"seen": 1796679898,
-"lang": "en",
-"hot": false
-},
-{
-"id": "3dcc0d2470da",
-"g": "top",
-"t": "Motorola Razr Flex 27 leaks in new set of images - GSMArena.com news",
-"src": "GSMArena.com",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2hSTmRJZEF5VHZYTG5FQllFejR1NVRUajE3Ym05bTdWUENUb04wX0lRb0ZzYm5ndDMxSVNrWEVHU3FlN0Y5cGlYZFRtcFJ3U1dsWkFkd0ZfTUhTR3dXdmU3bWxJamthUFUtWnFwSl9lVnp5UlhKUkNXUUswbEFnU1hEMzdCTUtGajZVblVfclFydnPSAY8BQVVfeXFMTWpoVXZZeDFGSnhJYTVnaThzQlJUUDBSdXVPaHZnRnJvNzlFeld3R3RZVUQyVzhQa0dKM1U4Y3BVU294TUJfV01keDB5dFNVOTc3dDNpU2xXdEhpZ0x3VVNEanQ4aU9raHFFTVVBOW1IRm42d1ZicVRtV3NCZVJXRTh0T0NPSUlsM1QwUi1PVXM?oc=5",
-"ts": 1796644802,
-"seen": 1796766022,
 "lang": "en",
 "hot": false
 },
@@ -33836,17 +34672,6 @@
 "hot": false
 },
 {
-"id": "35eb3562b65f",
-"g": "top",
-"t": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
-"src": "The Guardian",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazlSOVhNSkxtMDJlQndrWFVJN1FNNnlFUy1JLUlvYnE5Z3RlSXBoLVdNZkFHd01nalpMczVhUnl3RmNVTUt4OEZWNGpNakFPQW1RQVV4LUVLVDlPdl96X2toSTZHQjlFTXlEbFY3UV9kSHRsTEdqWkE3Ri1zeFk4NmxnTTI2Tlo5WUNPZEpCNG44REhuUDhKVF9Zczc2azlIbFQyVkgycmFpMG9rVlhySXFpc3g?oc=5",
-"ts": 1796644800,
-"seen": 1796658706,
-"lang": "en",
-"hot": false
-},
-{
 "id": "7931888bcb90",
 "g": "fin",
 "t": "The Fed is set to raise rates this week. Its next move is less clear.",
@@ -33854,39 +34679,6 @@
 "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnR6ZE9LOVAxN1FpWThBSURWdm14Nnh3eVVIV1Q3dENqcHR1Um11RFZDbDZQQS1fa0oxRGIzbUNwUzhNZVIyd3N6VElrUmlmT0ROVnphR0dHLTRraFFlZHNIcFRhWWJaN3FId3pCMmo0ajY1cUE2V2lTNnpiUC1jRjZsallZbVBSd0NudlRZUnY0QUZVZ2Vfc0VqM1duNWx0X2ZzOWdnMi1EVnRCTS1RcWMtbmFrWllLR0hic2ZhOWVlUQ?oc=5",
 "ts": 1796644800,
 "seen": 1796690639,
-"lang": "en",
-"hot": false
-},
-{
-"id": "f096842b2793",
-"g": "top",
-"t": "Soldier Made $400,000 From Polymarket Bets Over Maduro’s Capture, U.S. Says",
-"src": "The New York Times",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSk83NVJPZHZfS0lLVy1pOXVLc0M0NDhiU0RwNmt5azlQODlxMzJYZmp0S2pjbWZxakZxeUN3c2p5YXV2bVAzeW1MMjJjUERQUWJRdWFuZGtHMTlJM0QyVHUtN2R3bWdrd1pRQWJLRUFLU0lGNkw1Zjl3cVp2OEo5aGVlQmUxUQ?oc=5",
-"ts": 1796644690,
-"seen": 1796658706,
-"lang": "en",
-"hot": false
-},
-{
-"id": "b3063228fdc4",
-"g": "top",
-"t": "Couples to get married at Stonehenge for first time in 2027",
-"src": "CNN",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRHdQMHl6TVhLNjRwdmx6eEFuWGxmSW03QnhISlBvZG5ING1fY2xYemhjbnFXcEVnQXlVOGtfVVJBTGFPR3RQRUdubHBlMVZKdzZfanFGRk5fQnFWRXBoZ3lFMnoxeHh5b1hWNW92MHBDMTFSS0tSbnA5R1B3cm9ZbkZCd1Rpb1E?oc=5",
-"ts": 1796644669,
-"seen": 1796658706,
-"lang": "en",
-"hot": false
-},
-{
-"id": "ce9d519d78b6",
-"g": "top",
-"t": "Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms (TSLA)",
-"src": "Bloomberg",
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
-"ts": 1796644522,
-"seen": 1796647748,
 "lang": "en",
 "hot": false
 },
@@ -33924,56 +34716,12 @@
 "hot": false
 },
 {
-"id": "6a2cb154efcc",
-"g": "top",
-"t": "2026 CFP betting preview: Strengths, faults for every team and early predictions",
-"src": "ESPN",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnBIQllkb1dJRW9FdXcxU3BudWMxUk9hMDBleE5TVUFGSTE5NGVHaGZqdkJYZVFtS2diVEVQSTBiM0RGYlp5R0lXaTlsNVExU0k4bU5mdFQtcGJwbWJRUndobmRnX3J4ZkRfQnZTYlBqSU1CVXpaTzR1Y2JoakU2eWFtZHdLcUFPUXRIRkZLbzdBSkkwRFh1QVJQenpRUEROcGNEUDFYbFpvQTVMYm56Ug?oc=5",
-"ts": 1796643960,
-"seen": 1796658706,
-"lang": "en",
-"hot": false
-},
-{
-"id": "3561fbdc0d74",
-"g": "top",
-"t": "Schumer’s Retirement Sharpens a Decision for Ocasio-Cortez: Run for Senate or President?",
-"src": "The New York Times",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnZtYjVoeEZzeXJEVHpFbXlEeUFrby1FX2p3UnZ4elRqSlBUWjlDWG5JbngwUUtFUTJrdEhxdml5SkJOcUNhdm1Kb24wbmlVeTk2bnFodXhCQWwtVkJ5N3pWVjU0OEdoVjdRam1ITTJ5OHFrOWtNU19DVU5hTmY4TGM5RHdteXVNQ0MxLUwydUl2R2dvZDdqNTdvWVVTYnFiT2Z4WTgtSVlPdw?oc=5",
-"ts": 1796643720,
-"seen": 1796669400,
-"lang": "en",
-"hot": false
-},
-{
-"id": "08aeb6521384",
-"g": "top",
-"t": "共同通信 中国に1000万円を誤納税",
-"src": "Yahoo!ニュース 主要",
-"url": "https://news.yahoo.co.jp/pickup/6605403?source=rss",
-"ts": 1796643643,
-"seen": 1796647748,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "788dc2a7c03d",
 "g": "gay",
 "t": "I’m A Celeb’s Mariella Frostrup denies racism: ‘Everyone should feel free to say it’",
 "src": "PinkNews",
 "url": "https://www.thepinknews.com/2026/12/07/itv-im-a-celebrity-get-me-out-of-here-mariella-frostrup-aj-odudu-racism-claims/",
 "ts": 1796643605,
-"seen": 1796647748,
-"lang": "en",
-"hot": false
-},
-{
-"id": "4b107a586343",
-"g": "top",
-"t": "5 Things to Know About Gadi Eisenkot, Israel’s Likely Next Leader",
-"src": "The New York Times",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX3V6TmMydHJIQUpQNjhNOE8tX0JjOEVEeV9GZUpWWkVQYXpDN2hTVENhY2h3MUJMTjk0eUZwcXBsWTFteV80QURIM0E3aklSVl9lRTNscWhpbFo0M0NVZm5rTkhZSGxOYmdQbnpMSGNhUnhrUjduekFpcjI0TTJ0SENMVWVHMnEx?oc=5",
-"ts": 1796643394,
 "seen": 1796647748,
 "lang": "en",
 "hot": false
@@ -33990,28 +34738,6 @@
 "hot": false
 },
 {
-"id": "b73bd45a3662",
-"g": "top",
-"t": "Shedeur Sanders: High stepping wasn’t predetermined, but hope it made my Dad smile",
-"src": "NBC Sports",
-"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcG5QN2s4S1otNkZNYWNJdmV4QnVlMFc1MzBmMUYxWGxWcFVfRVk3RXhUQlgxSC14M3lJMUZnZTU4WmI1cmJwLWc4MUx4YTdLUEVNMW1IZXhtaXRlckdMX2FHXzBLeXUwV1h3ZDE2d1pGWFRSVG1Ta2lyOE9wbUdVREpSc1pELWtFWjR1NnZaU01YeDNFVVBmOFNvZWNsRmR1QUYwZnROTWM1UGxvLWxzem8zYWFSQWJaWGpUb2N1dEJ5MDR2dUFHMF8xN2t4QXZkRVdtOXAteGs?oc=5",
-"ts": 1796643336,
-"seen": 1796647748,
-"lang": "en",
-"hot": false
-},
-{
-"id": "ddff11de709b",
-"g": "top",
-"t": "馬喰町駅 壁に背つけ電車待つ客も",
-"src": "Yahoo!ニュース 主要",
-"url": "https://news.yahoo.co.jp/pickup/6605404?source=rss",
-"ts": 1796643108,
-"seen": 1796647748,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "6fae7f9613f4",
 "g": "fin",
 "t": "ドル売り継続、ドル円一時１６０．２８レベル＝ロンドン為替",
@@ -34020,50 +34746,6 @@
 "ts": 1796643103,
 "seen": 1796647748,
 "lang": "ja",
-"hot": false
-},
-{
-"id": "bc12a6e4ab92",
-"g": "top",
-"t": "ニュース - チーム - 2027年度新人選手入団発表会",
-"src": "阪神タイガース 公式サイト",
-"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeXRjNU1nLTBRRmxrNDZaenlHVThQWWtLUzFKQ19reDllRHUwLV9FMHBUNVNMU090UDNHU3dBeFpRR0IybDEyYUlBRG1fbkF2a0UzT1hLc3ZjSnR2TFRDSFhR?oc=5",
-"ts": 1796643027,
-"seen": 1796647748,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "8947a5015e9d",
-"g": "top",
-"t": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-"src": "CNBC",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZQXBMSmpQaDg2c055YUdRTW9CUHpZSXp6XzQyNmdFbmlKcEFKR0VXaW9WQkplQXNFcGdwSC1HUl85RktHOE5KaHRWdklQM2tXNDZqbGg2M3FKYm1KTXZYcGhUTjQ3V3laRVpuX21abDVlRWNVNmlKTVRnMkM5UdIBgwFBVV95cUxQQTlwR095RFEyTWJUR2c0TkpGMm5haHo1a3B5ZTl5UWhTTmNWVnY1UGJwcmJfQjFhQWJOSmFUNHJvaXdab3JwZkRXX0FscTNuSEJSSkNWeURISFRvdWdMNGNaaGtVQUZZcmxiX3NBdUYzeWhFOUlhYWxBYUUzZlRUZFotaw?oc=5",
-"ts": 1796643001,
-"seen": 1796658706,
-"lang": "en",
-"hot": false
-},
-{
-"id": "7ef756dcb89b",
-"g": "top",
-"t": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
-"src": "WIRED",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdjZJV1pWZ1lSZXBVU21MNVd0cFhQN2RTM2JNczdpdG5EdnVyenhaTGh4TXhNb1g3YlB4X3JyZ1haa2hvTWRaMk5fRDlJYnBWcmZNNlRic2E0OEFEMHBUU1hNZjFVZWMwOWpqSHFOdTZBZlVaZkhtYWJUVUl0dEROY2ZUMDIyaGNFcVZQdTE0cE9xaWdNcDhWeG1n?oc=5",
-"ts": 1796643000,
-"seen": 1796669400,
-"lang": "en",
-"hot": false
-},
-{
-"id": "d49522fc9db6",
-"g": "top",
-"t": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
-"src": "WIRED",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Sb2lBT2NPMGNhVzZYRTVKNmF3SlBURTJobDhRWDdpTXBLa2RuU3c0a0NyZVE5TG9hd0JjZjRmNGhlNzJNTHdYNFNfWUVRTU9BYTlRZE9RVDdJQ1ZPYUQ0S3JUTU0xNmVZemF3?oc=5",
-"ts": 1796643000,
-"seen": 1796669400,
-"lang": "en",
 "hot": false
 },
 {
@@ -34078,17 +34760,6 @@
 "hot": false
 },
 {
-"id": "f24f38dbe733",
-"g": "top",
-"t": "ロシアが英金融街破壊を画策、訪英のゼレンスキー氏が警告（ロイター）",
-"src": "Yahoo!ニュース",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KekxOaTFBeDZPUVdUQTZqVUdMMUpCZ3JXelJZcV9HN081ajNsT3ZVZ3o4R3UwVU1PaTd2UXRtTk14b0YtNXVTZ3VCZVUxV2VJYV9Ga0RncldYZ2hncXlpekp1eHJDZEM3SFVRSHVrUXpSSno1bmo1VUJGcnVpY0k?oc=5",
-"ts": 1796642916,
-"seen": 1796658706,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "8522dc27e98d",
 "g": "fin",
 "t": "日経平均、6万円攻防も321円安 年末調整の売り圧力続く",
@@ -34097,17 +34768,6 @@
 "ts": 1796642700,
 "seen": 1796647748,
 "lang": "ja",
-"hot": false
-},
-{
-"id": "d612ffd001bb",
-"g": "top",
-"t": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
-"src": "The Guardian",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUdOR0lpQ3h0Q01fT0p0Y0M1Zi1QZHlVaktlZEZ1RkNVX1JxTExlOHp4ZDQ0T2RWUGFWWmRCQXh6R3cxblYxc1V6R09mbEgwM1czdE1sNVV3cXYtTkxoWGM2cGVIY2RrTjJNcm1NNnlNTnp2dmVWM0dZNElJQVZ6OHJDU0E0OF92Zm9QMGhNVDcwMW5rOWRaY2F3dzRwRzIycEc3VktMeElBMG40TWEzMUpvQQ?oc=5",
-"ts": 1796642348,
-"seen": 1796647748,
-"lang": "en",
 "hot": false
 },
 {
@@ -34133,28 +34793,6 @@
 "hot": false
 },
 {
-"id": "ad36d68d7dd7",
-"g": "top",
-"t": "焼き肉など 円安で「国産シフト」",
-"src": "Yahoo!ニュース 主要",
-"url": "https://news.yahoo.co.jp/pickup/6605401?source=rss",
-"ts": 1796641942,
-"seen": 1796647748,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "35c32ea897d6",
-"g": "top",
-"t": "消費減税 公明党が参院でも反対へ",
-"src": "Yahoo!ニュース 主要",
-"url": "https://news.yahoo.co.jp/pickup/6605399?source=rss",
-"ts": 1796641798,
-"seen": 1796647748,
-"lang": "ja",
-"hot": false
-},
-{
 "id": "318ab9d1b7c0",
 "g": "fin",
 "t": "日経平均の最高値更新「27年後半に」 QUICK12月調査",
@@ -34174,28 +34812,6 @@
 "ts": 1796641752,
 "seen": 1796647748,
 "lang": "ja",
-"hot": false
-},
-{
-"id": "cb1274f68968",
-"g": "top",
-"t": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-"src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVVqNVFnTzh3V0FTZEh1ZldDbnJfMURtYVdUUmZIZXBlNlpxaUx1d0poUjBibzdodTVNM2xMUFBVVmRjMEdxdUl2akZNWWM3YTlQVHZvTEtxT29BSDdnTTNJZEU0OVBUa0x4anZZaDZuVmhTT2NIanEyUWozNXF4aHlIRWlEdXhKNmVDNXI0VURwM3lLY0pzRlhRMkFnZlk?oc=5",
-"ts": 1796641680,
-"seen": 1796669400,
-"lang": "en",
-"hot": false
-},
-{
-"id": "240a07807ae4",
-"g": "top",
-"t": "NFL Week 13: Justin Jefferson has monster game, and the Bears’ win streak continues",
-"src": "NBC News",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXF6cjdiVGdKdVQtVktZTDZRYnloZU8zMUFOSFBkNmlhclZkOXNmbjVkaks2MGZXRl94MmxSaTBQWDhHSUg0Q2l5WlNtOW14RUxUb21IdEhGd1JPOHBqWkI2QWVRYWh0cGpXbGJxQ3FGV01QbzBnZVRDRWFOQjBjWFBJcHRQOXlJelRZVU4tVG0tQ0RxdE1UanUxRzRDb1VmTzZMXzZHcw?oc=5",
-"ts": 1796641560,
-"seen": 1796647748,
-"lang": "en",
 "hot": false
 },
 {
@@ -34240,61 +34856,6 @@
 "ts": 1796641320,
 "seen": 1796658706,
 "lang": "ja",
-"hot": true
-},
-{
-"id": "273c2f57cdb9",
-"g": "top",
-"t": "日本の在留資格 厳格化の流れか",
-"src": "Yahoo!ニュース 主要",
-"url": "https://news.yahoo.co.jp/pickup/6605402?source=rss",
-"ts": 1796641283,
-"seen": 1796647748,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "a610e3b01e2c",
-"g": "top",
-"t": "North Carolina HOA jacks up fees to $2,500 a month as fed up homeowners fear losing their houses",
-"src": "Fox News",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeDFEb2ZXRC0wNzJzam9xY1RqYjI4d2ltcVc1RWFNOEFsNFVqU2gzUEoyMDA5eVJ3aGYzUVhLb1JfYWIwWUdzVUVjZ21JdmhHQ0d3UGJEZ0V3bm1hbDF2T2ppTFpNanl1Y0ljcnAwb3pacHFjMUV0Qno3MDFXTmUzeXJmNEFiQXUtUHlzVVVUZ0JOUFFabjA4LTRlcXd0a3RadmhBa1R3b1BKYmfSAbABQVVfeXFMT2lMZnNpdWZRT2hrX0wwOGZZcGZLejVuSnQ5MU0tUHlTVmhhVUNTRXh2Z0R4NndXUTB3VWJyNjBMd2RLSy1ocHBaTUhjbms4ZHkyVWwxa0Z1YlJRcGFHN2RiWURGSUZDSEVPUVhNSndnOHBYZ2pCUnB5anNBS1JVaGpzUTc2Tjd2RDJrYktxN3pyNDJNUHZhWnNkNmZnd2x6YmJlZGQtc0ZLak5Mb3RONmM?oc=5",
-"ts": 1796641239,
-"seen": 1796669400,
-"lang": "en",
-"hot": false
-},
-{
-"id": "526e516a1569",
-"g": "top",
-"t": "How CyberKnife helped a pro golfer fight prostate cancer without missing a day on the green",
-"src": "New York Post",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX2tuQzBVUlhCZDk3UkQ4cWt4bUxab2w5S09peFlmczd3dkpVZ3FwZ1JVdndINlM2YkFUVm1ObWQ3aGZzSGM5LUpqaTdpT0tWVjJCNExUYXB0aDR5aWUyNWozaEppcUVWN3VnY1RuYThrN0hkeGhDZHlxYjFicFZPWHFqX2ZLaGJRSEVPa2Rua2NoRUZlY0ZTSzRPczZSV1dqbVNV?oc=5",
-"ts": 1796641200,
-"seen": 1796647748,
-"lang": "en",
-"hot": false
-},
-{
-"id": "35ec82950c45",
-"g": "top",
-"t": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
-"src": "Space",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVctRVRxbHdHa0czYWRueThIUWx1V0xXQm90R0hhVWpicXZhNWV1b2plZ1gyaVEyOHJmN1NJVWkxZzFUUVo2SmtUYU1UQ0pUZ01BR0VfUWVfX2pfX1hxLUEzV0NfSE9fZVFtdUJiRTgyYTI1WUlUUDZhb1N4YTExdEdsbS13MWdVa0t2ay1RM3F5Qm9FZnFSRjZ5UDN5TkJsLUViUzI1bDdkQ1ZOTFgzMmJmNlV6UQ?oc=5",
-"ts": 1796641200,
-"seen": 1796658706,
-"lang": "en",
-"hot": false
-},
-{
-"id": "fdb07635b594",
-"g": "top",
-"t": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
-"src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEdIWHhxTENyaGFvcXQySWtBdEtXRUdVNER2ZzI3UXc0YWZNSHdyT0p2MDlrNmxLRFNfT0wtcmhZV3pOVWVsRFpGRUtLeW9DV3EtRWJQaWVvWG83anhCSHdfV0FZRXZTdDFPOU5IT0dQdlZVTWhFZ2lzelBwcDhMWHhYc2xmMS1ja1d4bzNnd0tGYzg?oc=5",
-"ts": 1796641140,
-"seen": 1796647748,
-"lang": "en",
 "hot": true
 },
 {
@@ -44623,215 +45184,6 @@
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGZWOTRuNzVaYmhyRXdJUFU1U2xTZU43N2tyUnMzenp1SjNMNUtldENpclBuNlVGT1JqUFU1cnZ0djNzMEMyZ0xHTzA2RE5ES1R2akQ2aHpBbmJiSUdpQnhIOTN2OTA0YlNqZk1yMmxkX0tXQ21WNGtIbjJmc2F4bHV6dw?oc=5",
 "ts": 1796389671,
 "seen": 1796539642,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "6a2be90a61f6",
-"g": "fin",
-"t": "Don’t Let Rate Hikes Shrink Your Payouts: 3 Dividend Stocks Built to Keep Paying",
-"src": "24/7 Wall St.",
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUc2V3FyMWFpeDZOWUF1aEJtTnM5RkNIN2UwazNjYXo3X0Fabzl6cFAzbVlKX2phNVFwN0xsVWRiZE9Da1FBVl9vZHhaanRPYkxERWNoNXVhcGI2TFVrNFl4WHo4d2ZsSnRhQ0ZlMEw1Y2NDaEFIVjROU25FQjQ4c1BNZGQyYzc4SnhwcHBXZ29JdmZxdkFPaG5lejJfSnZ6eFJDY1g0Ty1GdE16a3gydVFnLVIybEluNXl0cjBBQQ?oc=5",
-"ts": 1796389440,
-"seen": 1796558411,
-"lang": "en",
-"hot": false
-},
-{
-"id": "2b8705319b4a",
-"g": "ai",
-"t": "The biggest obstacle to runaway AI is paying for compute",
-"src": "TechCrunch AI",
-"url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-"ts": 1796389200,
-"seen": 1796481205,
-"lang": "en",
-"hot": false
-},
-{
-"id": "9212e2691771",
-"g": "gay",
-"t": "Matthew Lillard says nobody can claim Scream’s Billy and Stu ‘weren’t gay’",
-"src": "PinkNews",
-"url": "https://www.thepinknews.com/2026/12/04/matthew-lillard-billy-stu-scream-gay-theory/",
-"ts": 1796388157,
-"seen": 1796481205,
-"lang": "en",
-"hot": true
-},
-{
-"id": "1a6971888ec8",
-"g": "fin",
-"t": "Treasury Yields Ease Ahead of Jobs Report",
-"src": "Briefs Finance",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0hWTXNpMnJfRk9ZaG9fclA3TF9HQklPTWxodFM3S3lGWjEyZGhrOHN0alBRRlZ0Nm9ZNXgzMU1kRHdOZ0JYZWFyQmNIcG1vSzBGcGd2V3hSYWlxVmVTQ3d3QWtKbU42aXh4d01taEtqQzBWeWF1OTNRbHdZMFpYMUNVVVBQajdPN2ROTA?oc=5",
-"ts": 1796387160,
-"seen": 1796481205,
-"lang": "en",
-"hot": false
-},
-{
-"id": "c01d90ec315b",
-"g": "gay",
-"t": "「海外で同性婚、日本でも有効」 家裁支部、市に戸籍記載命じる",
-"src": "毎日新聞",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pdHozV1BDb1lyTm9nMEhGVTk3MlhMWkFVaXNQWnhNc1oxRUFDSnVQdjVWVFZpRmlRSE9fek9iamI4RDBFLWRMQ084b2RNdFZ2aXVLM3l3cFpSZzhiN1Q3VWdyZU0waUJq?oc=5",
-"ts": 1796387057,
-"seen": 1796481205,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "1e50323be85c",
-"g": "chem",
-"t": "不妊治療の着床率を大幅に高める促進剤開発や、現役高専准教授が手がける低価格の拡張式ロボット教材など、大阪の有望起業家3名を選出！",
-"src": "ニコニコニュース",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Cc3hhS0JGdUJhRFFxaFZicmp1NW9JSGNpa0ZqMVJacU4tMzlVdmxQMnNsS0xwc3M4UC1pN09wLWhpZmgyVjR3bEY0V3NlUWVabkFlN3NyWDhJY3ZteThubks5bTBhSWhwTVZlbUlzRVZnUXRkRFE?oc=5",
-"ts": 1796386518,
-"seen": 1796481205,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "3b70d55ca373",
-"g": "fin",
-"t": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes",
-"src": "Reuters",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDFIOHNTbk90RlFpS0JGNlRLTEJHOU9nSHdrbGZjaTlrajdnenpHRm40WmxkX2pxOXhtcVEzS1d1VmdCUXNNWGxMU2M3WGtMT1VrVWNES3dWekcwbms0NExBWFg0RlBMRzBpaGV5V2xpNDNhVXhzYXZIODM5ckhpOGw2SWREeGwwNjJ4RnNvZnlCOUJHLWFzNnp6TmcxRFFYZG8tX3hrX1ZvN2V2dmIzUEJ3aWZjT2ZkY1I3cA?oc=5",
-"ts": 1796386459,
-"seen": 1796481205,
-"lang": "en",
-"hot": false
-},
-{
-"id": "c78501c557f2",
-"g": "gay",
-"t": "Washington judge pauses ban on transgender girls from girls’ school sports",
-"src": "PinkNews",
-"url": "https://www.thepinknews.com/2026/12/04/washington-judge-pauses-ban-on-transgender-girls-from-girls-school-sports/",
-"ts": 1796386244,
-"seen": 1796481205,
-"lang": "en",
-"hot": true
-},
-{
-"id": "c5c49da39116",
-"g": "gay",
-"t": "Two-thirds of parents say their trans kids aren’t protected from bullying at school",
-"src": "PinkNews",
-"url": "https://www.thepinknews.com/2026/12/04/sussex-trans-school-bullying/",
-"ts": 1796386029,
-"seen": 1796481205,
-"lang": "en",
-"hot": false
-},
-{
-"id": "923a21cdbb3c",
-"g": "chem",
-"t": "蝶理、昭光通商を288億円で完全子会社化 半導体材料と環境樹脂を強化",
-"src": "BigGo ファイナンス",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wRzFONTk2MnlfWTJXbi12dzZBYnpzYU9OMG5QajZYQzl4X3ExQzd3VlBmaFZKMjk0UTQ2dTZSWkxMNTlXVm1zY2lhQVdOXzhQUzhmV1ItcVFkVDBOeEZGaHkzTGxmSXRXeWRPYXZlRmZmSFFq?oc=5",
-"ts": 1796384100,
-"seen": 1796481205,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "e8224df322c1",
-"g": "chem",
-"t": "欧州委員会、フィンランドの55億ユーロのクリーン産業税額控除を承認 - ニュースと統計",
-"src": "IndexBox",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWE1FblNQdC1qNTduZGRqOUc2TzZ3bHc5MUswTi10ekVPRGVxV3psc1ZwNXpxY09QakhwTE9icl9odUhKMi10NmRrZVA4SUo3N0lZTEFqaDNVYVB2OVRpVjc0Q1R1SXN4X09HZHRCZlplYlhTOVVmYk1tOEhvWWdYNjhYLXdJT0pTWU1teGxIelZMUUNQdF9rSjZ4UlNqOXNvbWpMSFlWOER5QjhhVVBld2FpQU12MUtabDd3cg?oc=5",
-"ts": 1796383857,
-"seen": 1796506422,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "a7dbb93b34fc",
-"g": "gay",
-"t": "JoJo Siwa makes huge announcement days after Chris Hughes split",
-"src": "PinkNews",
-"url": "https://www.thepinknews.com/2026/12/04/jojo-siwa-dance-moms-new-era-season-3-chris-hughes-split-2026/",
-"ts": 1796383574,
-"seen": 1796481205,
-"lang": "en",
-"hot": false
-},
-{
-"id": "7e6822f91081",
-"g": "chem",
-"t": "蝶理＜8014＞、丸紅＜8002＞系投資会社アイ・シグマ傘下で化学品商社の昭光通商を子会社化",
-"src": "ｄメニューニュース",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb0lXQXp4SF8tSGJoNWUzc2pscEtKOHkzUG9KWTA4cUVYT2JsSTU3ZlNjMGtPcUJ5NzI3Y19EY2xTNEg2b1FfTVQ2UzBGQkdSb2dHek9TT2hMcklYallEeGZDSUR0SVRPLTROYXVKUU1Sd2R3djR3dkNna2NubmZUbFVwYzJ0cE3SAYcBQVVfeXFMUG9JV0F6eEhfLUhiaDVlM3NqbHBLSjh5M1BvSlkwOHFFWE9ibEk1N2ZTYzBrT3FCeTcyN2NfRGNsUzRINm9RX01UNlMwRkJHUm9nR3pPU09oTHJJWGpZRHhmQ0lEdElUTy00TmF1SlFNUndkd3Y0d3ZDZ2tjbm5mVGxVcGMydHBN?oc=5",
-"ts": 1796382540,
-"seen": 1796481205,
-"lang": "ja",
-"hot": false
-},
-{
-"id": "565baca1f12f",
-"g": "gay",
-"t": "I’m A Celeb’s Ant and Dec make Grindr joke as they say they met ‘nice fellas’",
-"src": "PinkNews",
-"url": "https://www.thepinknews.com/2026/12/04/itv-im-a-celebrity-get-me-out-of-here-ant-mcpartlin-declan-donnelly-grindr/",
-"ts": 1796382431,
-"seen": 1796481205,
-"lang": "en",
-"hot": false
-},
-{
-"id": "8910a92cd537",
-"g": "fin",
-"t": "Treasury Yields Dip Ahead of Jobs, Fed Decision",
-"src": "Briefs Finance",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlAwZzZfa290UWwzYl9neXVjZE1YQWhGLTBOVTAxVFRuSGZhY01ZNEZoOWdOaGJOWndlZXVaVVFhbmlMVUJqWm5NbENPb211OEVkQks3ZG8xMzlzMlFqQmNlaW1aMnFPYjRiN3RMdFl0cjZ3VVVEUmhOTmh0S19LY3ROLVNHcXZ0S2o1MGU0ZGpvUQ?oc=5",
-"ts": 1796382360,
-"seen": 1796506422,
-"lang": "en",
-"hot": false
-},
-{
-"id": "0165ee6ecb0a",
-"g": "gay",
-"t": "Hudson Williams is the Hottest Man of the Year, according to Grindr",
-"src": "PinkNews",
-"url": "https://www.thepinknews.com/2026/12/04/hudson-williams-is-the-hottest-man-of-the-year-according-to-grindr/",
-"ts": 1796382081,
-"seen": 1796481205,
-"lang": "en",
-"hot": false
-},
-{
-"id": "0d9f03cc033f",
-"g": "ai",
-"t": "Artificial intelligence for better weather, climate and water services: WMO's contribution and regional perspectives",
-"src": "World Meteorological Organization WMO",
-"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQjdXSFBBV3ZaMWtNWnBHOUdtWTFscGJacVg1dTJtc1N3R2RVRDZQYm5WbVhJQkRHUG1WYUNjS2JILV81al9hb2tERVNLekhYZnlJWXM4b0UydFhYMjgyNXNUaFE1VU1oT0dQNnFOdHY4MUFxamhPMWhhZFpVaXB6TUhtcHVNTFV4akhObEJfbFdrUE1YOTNFQ0djSDZkcEh4SEdSTWo1VXpZcGwtd1pKQkRKandWMVNVeGgwV0N2YS0?oc=5",
-"ts": 1796382052,
-"seen": 1796495608,
-"lang": "en",
-"hot": false
-},
-{
-"id": "d18a88b5a330",
-"g": "fin",
-"t": "Gold rose during four of the last five Fed hiking cycles. Here’s what investors are missing",
-"src": "Fortune",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbW1rekZseUozVGR6cVNJWW5kbXYxaDROVmNNY3BqVEhnTTRHTWRIdHg4YjZEUHhBU3NKQ2ZuMG5UUWMwOWNaU1Q3NHpXb2RjMGUwWVpUZm5PMjU3Z3A2MnItMlZySWcxRjlxZWtKVnpZWnF5MGl3T0RrU0VGZHpHVQ?oc=5",
-"ts": 1796381100,
-"seen": 1796481205,
-"lang": "en",
-"hot": false
-},
-{
-"id": "7cd6bb893b34",
-"g": "ai",
-"t": "生成ＡＩ時代の放送倫理 ＢＰＯと放送局が意見交換 広島",
-"src": "HOME広島ホームテレビ",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6Z3htT2l3XzlGOUplNFVicTZGWW9XZTN1RlVuZHpzMko0a25Gam80cV9IRGdKLXF1ekdfZDl5RnVhcEpVdDhPdDZaVGlRZE9xQjgxY2haak5wVF9PaV9uMWlKUS02YVd1LWlZYjZndw?oc=5",
-"ts": 1796380740,
-"seen": 1796481205,
 "lang": "ja",
 "hot": false
 }
