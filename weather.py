@@ -14,6 +14,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from config import GENRES, HOT_WEIGHT, KEEP_DAYS, MIN_DAYS_FOR_WEATHER, WEATHER
+import data_version
 
 BASE = Path(__file__).resolve().parent
 JST = timezone(timedelta(hours=9))
@@ -102,6 +103,7 @@ def main():
         part = {k: v for k, v in out.items() if (k in hidden) == keep}
         (BASE / "web" / "data" / name).write_text(
             f"window.{var} = " + json.dumps({"updated": now, "genres": part}, ensure_ascii=False) + ";\n", encoding="utf-8")
+    data_version.bump()  # ページに「データが変わった」と知らせる
     print("weather.js を書き出しました")
 
 
