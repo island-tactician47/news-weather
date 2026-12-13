@@ -44,13 +44,25 @@ jobs:
       - name: ② 天気を計算
         run: python weather.py
 
+      # 実行中にコードがpushされていると、そのままのpushは断られる。
+      # 最新のmainの上に載せ直して最大3回やり直す。それでもだめなら警告だけ出し、公開は続ける
+      # （次の回で取り直すので、失うのは今回の新着の保存だけ）。
       - name: 結果をリポジトリに保存
+        continue-on-error: true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
           git add data web/data
-          git diff --cached --quiet || git commit -m "ニュース更新 $(date +'%Y-%m-%d %H:%M')"
-          git push
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "ニュース更新 $(date +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            echo "保存に失敗（${i}回目）。少し待ってやり直します"
+            sleep $((i * 10))
+          done
+          echo "::warning::見出しの保存に3回失敗しました。ページの公開は続けます"
+          exit 1
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
