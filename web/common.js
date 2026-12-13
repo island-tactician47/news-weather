@@ -12,10 +12,16 @@
   header.appendChild(b);
 })();
 
-// データファイルを毎回最新で読む（古いキャッシュを表示しないように）
+// データの版番号（version.js、数十バイト）だけは毎回最新を読む。
+// ここで書き込んだ script は、ページの次の <script>（loadData を呼ぶ所）より先に実行される。
+document.write(`<script src="data/version.js?v=${Date.now()}"><\/script>`);
+
+// データファイルは版番号を付けて読む。データが変わらない間はブラウザのキャッシュを使い、
+// 更新されたら版番号が変わるので必ず新しいものを読む（古いキャッシュは表示しない）。
+// version.js が無い・読めないときは、これまでどおり毎回読み直す。
 // 隠しモード中は、隠しジャンルのデータ（x.js・xw.js）も一緒に読む
 function loadData(name) {
-  const v = Date.now();
+  const v = encodeURIComponent(window.DATA_VERSION || Date.now());
   document.write(`<script src="data/${name}?v=${v}"><\/script>`);
   if (SECRET && name === "news.js") document.write(`<script src="data/x.js?v=${v}"><\/script>`);
   if (SECRET && name === "weather.js") document.write(`<script src="data/xw.js?v=${v}"><\/script>`);

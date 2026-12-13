@@ -21,6 +21,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from config import GENRES, KEEP_DAYS, MAX_PER_FEED, MAX_PER_GENRE, TIMEOUT, USER_AGENT, WEB_PER_GENRE
+import data_version
 
 BASE = Path(__file__).resolve().parent
 DATA = BASE / "data"
@@ -187,6 +188,7 @@ def main():
     write_js(WEB_DATA / "x.js", "NEWS_X", {"genres": genre_list(True),
              "items": [it for it in web if it["g"] in hidden],
              "feeds": [st for st in status if st["genre"] in hidden]})
+    data_version.bump()  # ページに「データが変わった」と知らせる
 
     ok = sum(s["ok"] for s in status)
     print(f"\n取得元 {ok}/{len(status)} 成功、新着 {added_total}件、保存 {len(kept)}件")

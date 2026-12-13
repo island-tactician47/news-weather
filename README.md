@@ -26,6 +26,7 @@ NEW は、前回アプリを開いた後に入った見出しに付く。🔥は
 | config.py | ジャンル・取得元（RSS）・🔥の言葉・天気のしきい値。**取得元の追加はここだけ** |
 | fetch_news.py | ① ニュース取得 → data/items.json、web/data/news.js・status.js |
 | weather.py | ② 天気と話題の言葉 → web/data/weather.js |
+| data_version.py | データの版番号 → web/data/version.js（①②の最後に更新。ページはこれを見て、データが変わったときだけ news.js などを読み直す） |
 | launcher.py / launch.bat | PCで手動実行・ページを開くランチャー |
 | web/ | 表示ページ（ページごとに html・js を分けている。共通部品は common.js・common.css） |
 | workflow/update.yml | GitHub Actions の設定（リポジトリでは .github/workflows/update.yml に置く） |
