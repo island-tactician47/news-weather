@@ -10,6 +10,7 @@
 出力: web/data/weather.js（隠しジャンルは web/data/xw.js）
 """
 import json
+import math
 import re
 import time
 from collections import Counter
@@ -67,7 +68,7 @@ def fetch_failure(feeds):
     failed = [f for f in feeds if f.get("ok") is False]
     if not failed:
         return None
-    oks = [f["last_ok"] for f in feeds if isinstance(f.get("last_ok"), (int, float)) and not isinstance(f.get("last_ok"), bool)]
+    oks = [f["last_ok"] for f in feeds if isinstance(f.get("last_ok"), (int, float)) and not isinstance(f.get("last_ok"), bool) and math.isfinite(f["last_ok"])]
     return {"n": len(failed), "total": len(feeds), "last_ok": int(max(oks)) if oks else None}
 
 
