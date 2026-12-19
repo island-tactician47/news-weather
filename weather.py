@@ -4,9 +4,13 @@
 ふだん ＝ 取得を始めてから直近24時間より前までの、1日あたりの平均（最大 KEEP_DAYS 日）。
 貯まった日数が MIN_DAYS_FOR_WEATHER 未満の間は「観測中」と表示する。
 
+取得元が落ちているジャンルは、見出しが入らず数が減って「静か」に見えてしまうので、天気ではなく「取得できず」と出す
+（data/feed_status.json の、直近の取得の成否を見る。決め方は docs/仕様書.md の「取得に失敗したとき」）。
+
 出力: web/data/weather.js（隠しジャンルは web/data/xw.js）
 """
 import json
+import math
 import re
 import time
 from collections import Counter
@@ -46,6 +50,31 @@ def words_of(title):
     return ws
 
 
+def load_feed_status():
+    """ジャンルごとの取得元の成否（fetch_news.py が書く data/feed_status.json）。ファイルがない・壊れているときは空（＝不明。失敗とは扱わない）。"""
+    try:
+        rows = json.loads((BASE / "data" / "feed_status.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    by = {}
+    for r in rows if isinstance(rows, list) else []:
+        if isinstance(r, dict) and isinstance(r.get("genre"), str):
+            by.setdefault(r["genre"], []).append(r)
+    return by
+
+
+def fetch_failure(feeds):
+    """直近の取得で失敗した取得元があれば {"n": 失敗数, "total": 取得元の数, "last_ok": 最後に取得できた時刻（なければ None）}、なければ None。"""
+    failed = [f for f in feeds if f.get("ok") is False]
+    if not failed:
+        return None
+    oks = [f["last_ok"] for f in feeds if isinstance(f.get("last_ok"), (int, float)) and not isinstance(f.get("last_ok"), bool) and math.isfinite(f["last_ok"])]
+    return {"n": len(failed), "total": len(feeds), "last_ok": int(max(oks)) if oks else None}
+
+
+QUIET_LIMIT = WEATHER[1][0]   # これ未満は「静か」「やや静か」
+
+
 def pick_weather(score):
     for limit, icon, label in WEATHER:
         if score < limit:
@@ -61,6 +90,7 @@ def main():
     first_all = meta.get("first_fetch", now)
 
     today = datetime.fromtimestamp(now, JST).date()
+    feed_status = load_feed_status()
     out = {}
     for g in GENRES:
         gi = [it for it in items if it["g"] == g["id"]]
@@ -79,6 +109,13 @@ def main():
         denom = max(1.0, avg_n + HOT_WEIGHT * avg_hot)
         score = (n24 + HOT_WEIGHT * hot24) / denom if not observing else 1.0
         icon, label = pick_weather(score) if not observing else ("🔭", "観測中")
+        # 取得元が落ちていると見出しが入らず、数が減って「静か」に見える。落ちているときは天気を出さない（一部だけ落ちていて、
+        # 静かな側の天気になるときも出さない。「いつも通り」以上は少なく数えた下限でも成り立つので、そのまま出して注意書きを付ける）
+        fail = fetch_failure(feed_status.get(g["id"], []))
+        if fail and fail["n"] >= fail["total"]:
+            icon, label = "⚠️", "取得できず"
+        elif fail and not observing and score < QUIET_LIMIT:
+            icon, label = "⚠️", "一部取得できず"
 
         # 日ごとの見出し数（直近 KEEP_DAYS 日、日本時間）
         daily = Counter(datetime.fromtimestamp(it["ts"], JST).date() for it in gi)
@@ -96,7 +133,10 @@ def main():
             "daily": [{"d": f"{d.month}/{d.day}", "n": daily.get(d, 0)} for d in days],
             "words": words,
         }
-        print(f"  {g['name']:<8} {icon} {label}（24時間 {n24}件・🔥{hot24}、ふだん {avg_n:.1f}件/日、指数 {score:.2f}）")
+        if fail:
+            out[g["id"]]["fail"] = fail
+        print(f"  {g['name']:<8} {icon} {label}（24時間 {n24}件・🔥{hot24}、ふだん {avg_n:.1f}件/日、指数 {score:.2f}）"
+              + (f" ⚠取得元 {fail['n']}/{fail['total']} が失敗" if fail else ""))
 
     hidden = {g["id"] for g in GENRES if g.get("hidden")}
     for name, var, keep in (("weather.js", "WEATHER", False), ("xw.js", "WEATHER_X", True)):

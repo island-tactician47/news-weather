@@ -4,6 +4,8 @@
 .wx .name { font-size: 17px; font-weight: bold; }
 .wx .label { font-size: 15px; }
 .wx .count { font-size: 12px; color: var(--sub); }
+.wx .count.warn { color: #b45309; font-weight: bold; }
+.wx .count.warn a { color: inherit; margin-left: 4px; }
 .bars { display: flex; align-items: flex-end; gap: 4px; height: 40px; margin: 6px 0 2px; }
 .bars div { flex: 1; background: #cfd4dc; border-radius: 3px 3px 0 0; min-height: 2px; }
 .bars div.today { background: var(--gc, #33415c); }
